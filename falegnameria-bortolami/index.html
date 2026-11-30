@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bozza di proposta · Falegnameria Bortolami</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#221c18;--muted:#6e645b;--bg:#f3eee7;--paper:#fbf8f3;--line:#ddd3c6;--esp:#1e1714;--esp2:#2c221d;--brass:#b08442;--brass2:#d4ad6a;--soft:#ece2d3;--onD:#f3eee7}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+svg{display:block}
+img{display:block;max-width:100%}
+[hidden]{display:none!important}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08}
+.proposal{background:#0f0b09;color:#d9cfc2;font-size:13px;text-align:center;padding:9px 16px}
+.proposal a{color:var(--brass2);text-decoration:underline}
+header{position:sticky;top:0;z-index:50;background:rgba(30,23,20,.96);backdrop-filter:blur(8px);color:var(--onD);border-bottom:1px solid rgba(212,173,106,.18)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:78px;gap:16px}
+.brand{display:flex;align-items:center;gap:14px;min-width:0}
+.mono{flex:none;width:46px;height:46px;border:1px solid var(--brass2);display:grid;place-items:center;font:600 22px "Cormorant Garamond";color:var(--brass2);letter-spacing:.02em}
+.brand b{font:600 22px "Cormorant Garamond";display:block;white-space:nowrap;letter-spacing:.02em}
+.brand small{display:block;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:rgba(243,238,231,.6)}
+.menu{display:flex;gap:30px;font-size:13.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.menu a{color:rgba(243,238,231,.85)}.menu a:hover{color:var(--brass2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 24px;font-weight:600;font-size:14.5px;letter-spacing:.04em;transition:.2s;white-space:nowrap;border-radius:0}
+.btn svg{width:18px;height:18px}
+.btn-b{background:var(--brass);color:#fff}.btn-b:hover{background:#9a7136}
+.btn-l{border:1px solid rgba(243,238,231,.6);color:var(--onD)}.btn-l:hover{background:rgba(255,255,255,.08)}
+.btn-d{border:1px solid var(--esp);color:var(--esp)}.btn-d:hover{background:var(--esp);color:var(--onD)}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:6px;color:var(--onD)}
+.burger svg{width:28px;height:28px}
+@media(max-width:960px){.menu{display:none}.burger{display:block}.nav .btn{padding:10px 14px;font-size:14px}
+.menu.open{display:flex;position:absolute;top:78px;left:0;right:0;flex-direction:column;gap:0;background:var(--esp)}
+.menu.open a{padding:16px 20px;border-top:1px solid rgba(255,255,255,.08)}}
+@media(max-width:560px){.brand small{display:none}.nav .btn .t{display:none}.brand b{font-size:19px}}
+
+/* hero */
+.hero{position:relative;min-height:clamp(560px,82vh,860px);display:flex;align-items:flex-end;color:var(--onD);overflow:hidden;background:radial-gradient(ellipse at 80% 20%,#4a3426,transparent 60%),linear-gradient(160deg,#2c221d,#140f0d)}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.85) brightness(.8)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,15,13,.25) 0%,rgba(20,15,13,.55) 45%,rgba(20,15,13,.92) 100%)}
+.hero .wrap{position:relative;z-index:1;padding-top:110px;padding-bottom:70px;width:100%}
+.over{display:inline-flex;align-items:center;gap:12px;font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--brass2);margin-bottom:22px}
+.over::before{content:"";width:40px;height:1px;background:var(--brass2)}
+.hero h1{font-size:clamp(40px,6.4vw,82px);max-width:900px;font-weight:600}
+.hero h1 em{font-style:italic;color:var(--brass2);font-weight:500}
+.hero p.sub{font-size:18px;color:rgba(243,238,231,.82);max-width:600px;margin:22px 0 34px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);margin-top:56px;border-top:1px solid rgba(212,173,106,.3)}
+.strip div{padding:22px 22px 0 0}
+.strip b{display:block;font:600 30px "Cormorant Garamond";color:var(--brass2)}
+.strip span{font-size:14px;color:rgba(243,238,231,.72)}
+@media(max-width:700px){.strip{grid-template-columns:1fr}.strip div{padding:16px 0 0}}
+
+section{padding:96px 0}
+.kick{color:var(--brass);font-weight:700;font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;margin-bottom:12px}
+.h2{font-size:clamp(32px,4.4vw,52px);max-width:760px}
+.lead{color:var(--muted);font-size:17px;max-width:640px;margin-top:16px}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+
+/* categorie */
+.cats{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:48px}
+.cat{position:relative;overflow:hidden;min-height:300px;background:linear-gradient(150deg,#3a2c24,#1e1714);color:var(--onD);display:flex;align-items:flex-end;grid-column:span 2}
+.cat:nth-child(1),.cat:nth-child(2){grid-column:span 3;min-height:380px}
+.cat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.9) contrast(1.04);transition:transform .6s}
+.cat:hover img{transform:scale(1.05)}
+.cat::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(20,15,13,.85))}
+.cat .pat{position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 22px,rgba(212,173,106,.07) 22px 23px)}
+.cat .t{position:relative;z-index:1;padding:24px;width:100%;display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.cat h3{font-size:30px}
+.cat small{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--brass2);margin-bottom:4px}
+.cat .arr{flex:none;width:42px;height:42px;border:1px solid rgba(243,238,231,.5);display:grid;place-items:center;transition:.25s}
+.cat:hover .arr{background:var(--brass);border-color:var(--brass)}
+.cat .arr svg{width:18px;height:18px}
+@media(max-width:900px){.cats{grid-template-columns:1fr 1fr}.cat,.cat:nth-child(1),.cat:nth-child(2){grid-column:span 1;min-height:260px}.cat:nth-child(5){grid-column:span 2}}
+@media(max-width:560px){.cats{grid-template-columns:1fr}.cat,.cat:nth-child(5){grid-column:auto}}
+
+/* metodo */
+.method{background:var(--esp);color:var(--onD)}
+.method .lead{color:rgba(243,238,231,.72)}.method .kick{color:var(--brass2)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:52px;border-top:1px solid rgba(212,173,106,.3)}
+@media(max-width:960px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:580px){.steps{grid-template-columns:1fr}}
+.step{padding:30px 26px 10px 0}
+.step .n{font:500 italic 46px/1 "Cormorant Garamond";color:var(--brass2)}
+.step h3{font-size:26px;margin:12px 0 10px}
+.step p{color:rgba(243,238,231,.74);font-size:15px}
+
+/* finiture */
+.fin{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
+@media(max-width:900px){.fin{grid-template-columns:1fr;gap:34px}}
+.flist{display:grid;gap:0;border-top:1px solid var(--line)}
+.fi{display:flex;gap:20px;padding:22px 0;border-bottom:1px solid var(--line)}
+.fi .sw{flex:none;width:52px;height:52px;border:1px solid var(--line)}
+.fi h3{font-size:24px;margin-bottom:4px}
+.fi p{color:var(--muted);font-size:15px}
+
+/* azienda */
+.about{background:var(--soft)}
+.about .g{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+@media(max-width:900px){.about .g{grid-template-columns:1fr;gap:40px}}
+.about p.txt{color:var(--muted);font-size:16.5px;margin-top:16px;max-width:600px}
+.names{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.names span{background:var(--paper);border:1px solid var(--line);padding:8px 16px;font-size:14px;font-weight:600}
+.award{background:var(--esp);color:var(--onD);padding:40px;position:relative}
+.award::before{content:"";position:absolute;inset:12px;border:1px solid rgba(212,173,106,.35);pointer-events:none}
+.award svg{width:48px;height:48px;color:var(--brass2);margin-bottom:18px}
+.award b{display:block;font:600 34px/1.1 "Cormorant Garamond"}
+.award span{display:block;color:rgba(243,238,231,.72);margin-top:10px;font-size:15px}
+.award .sep{height:1px;background:rgba(212,173,106,.3);margin:24px 0}
+.award .c b{font-size:24px}
+
+/* cta */
+.cta{background:var(--brass);color:#fff;padding:56px;display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
+@media(max-width:560px){.cta{padding:34px 22px}}
+.cta h2{font-size:clamp(28px,3.6vw,42px);max-width:600px}
+.cta p{opacity:.9;margin-top:10px;max-width:520px}
+.cta .btn-w{background:#fff;color:var(--esp)}
+.cta .btn-l{border-color:rgba(255,255,255,.75)}
+
+/* contatti */
+.contact{display:grid;grid-template-columns:1fr 1.15fr;gap:46px}
+@media(max-width:940px){.contact{grid-template-columns:1fr}}
+.row{display:flex;gap:16px;padding:15px 0;border-bottom:1px solid var(--line)}
+.row span{width:100px;flex:none;color:var(--muted);font-size:14px}
+.row div{min-width:0;overflow-wrap:anywhere}
+.row a{color:var(--esp);font-weight:700;border-bottom:1px solid var(--brass)}
+.map{overflow:hidden;border:1px solid var(--line);min-height:400px;background:var(--soft)}
+.map iframe{width:100%;height:100%;min-height:400px;border:0;display:block}
+footer{background:var(--esp);color:rgba(243,238,231,.65);font-size:14px;padding:36px 0;margin-top:96px}
+footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.fab{display:none;position:fixed;right:16px;bottom:16px;z-index:60;background:var(--brass);color:#fff;padding:14px 20px;font-weight:700;align-items:center;gap:8px;box-shadow:0 10px 28px -8px rgba(0,0,0,.5)}
+.fab svg{width:18px;height:18px}
+@media(max-width:960px){.fab{display:inline-flex}}
+.wip{min-height:70vh;display:grid;place-items:center;text-align:center;padding:80px 20px}
+.wip .ic{width:74px;height:74px;margin:0 auto 16px;border:1px solid var(--brass);color:var(--brass);display:grid;place-items:center}
+.wip .ic svg{width:34px;height:34px}
+.wip h1{font-size:clamp(38px,5.4vw,62px);margin:6px 0 14px}
+.wip p{color:var(--muted);max-width:520px;margin:0 auto 28px;font-size:17px}
+.wip .ctas{justify-content:center}
+</style>
+</head>
+<body>
+
+<div class="proposal">Bozza di proposta realizzata da Neoverso per il nuovo sito di Falegnameria Bortolami · Non è il sito ufficiale · <a href="https://neoverso.it/?a=falegnameria-bortolami">Chi siamo</a></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#"><span class="mono">B</span><span><b>Falegnameria Bortolami</b><small>Arredi su misura · Padova</small></span></a>
+    <nav class="menu" id="menu"><a href="#p-azienda">Azienda</a><a href="#p-galleria">Galleria</a><a href="#p-finiture">Finiture</a><a href="#p-contatti">Contatti</a></nav>
+    <div style="display:flex;align-items:center;gap:8px">
+      <a class="btn btn-b" href="tel:+390498713694"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span class="t">049 8713694</span></a>
+      <button class="burger" aria-label="Apri il menu" onclick="document.getElementById('menu').classList.toggle('open')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="home">
+
+<section class="hero" style="padding:0">
+  <img class="bg" src="https://www.falegnameriabortolami.com/img/ban0.jpg" alt="" loading="eager" onerror="this.remove()">
+  <div class="wrap">
+    <div class="over">Falegnameria artigiana · Padova</div>
+    <h1>Arredi su misura, <em>nati nel nostro laboratorio</em></h1>
+    <p class="sub">Dal 1955 progettiamo e realizziamo arredi di interni per privati ed enti pubblici, su nostro disegno o su quello del committente.</p>
+    <div class="ctas">
+      <a class="btn btn-b" href="tel:+390498713694"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Chiama 049 8713694</a>
+      <a class="btn btn-l" href="mailto:info@falegnameriabortolami.com?subject=Richiesta%20informazioni%20arredo%20su%20misura">Scrivici</a>
+    </div>
+    <div class="strip">
+      <div><b>Dal 1955</b><span>Più di 60 anni di attività</span></div>
+      <div><b>Premio Città di Padova</b><span>Anno 2000 · Associazione Antichi Mestieri</span></div>
+      <div><b>Su misura</b><span>Progetto, laboratorio, posa e assistenza</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="galleria">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <div class="kick">Cosa realizziamo</div>
+        <h2 class="h2">Ogni ambiente, su misura</h2>
+        <p class="lead">Arredi di qualità e dal design curato, per la casa e per gli spazi pubblici.</p>
+      </div>
+      <a class="btn btn-d" href="#p-galleria">Tutta la galleria</a>
+    </div>
+    <div class="cats">
+      <a class="cat" href="#p-arredo-cucine"><span class="pat"></span><img src="https://www.falegnameriabortolami.com/imm/pics/c26.jpg" alt="Cucina su misura realizzata dalla Falegnameria Bortolami" loading="lazy" onerror="this.remove()"><div class="t"><div><small>Galleria</small><h3>Arredo cucine</h3></div><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+      <a class="cat" href="#p-spazi-interni"><span class="pat"></span><img src="https://www.falegnameriabortolami.com/imm/pics/sp95.jpg" alt="Arredo di interni realizzato dalla Falegnameria Bortolami" loading="lazy" onerror="this.remove()"><div class="t"><div><small>Galleria</small><h3>Spazi interni</h3></div><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+      <a class="cat" href="#p-arredo-bagno"><span class="pat"></span><img src="https://www.falegnameriabortolami.com/imm/pics/b41.jpg" alt="Arredo bagno su misura realizzato dalla Falegnameria Bortolami" loading="lazy" onerror="this.remove()"><div class="t"><div><small>Galleria</small><h3>Arredo bagno</h3></div><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+      <a class="cat" href="#p-spazi-esterni"><span class="pat"></span><img src="https://www.falegnameriabortolami.com/imm/pics/se01.jpg" alt="Arredo per esterni realizzato dalla Falegnameria Bortolami" loading="lazy" onerror="this.remove()"><div class="t"><div><small>Galleria</small><h3>Spazi esterni</h3></div><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+      <a class="cat" href="#p-arredamento-pubblico"><span class="pat"></span><img src="https://www.falegnameriabortolami.com/imm/pics/pub00.jpg" alt="Arredamento pubblico realizzato dalla Falegnameria Bortolami" loading="lazy" onerror="this.remove()"><div class="t"><div><small>Galleria</small><h3>Arredamento pubblico</h3></div><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="method">
+  <div class="wrap">
+    <div class="kick">Noi lo facciamo così</div>
+    <h2 class="h2">Dal primo incontro all'assistenza dopo la posa</h2>
+    <p class="lead">Il cliente è coinvolto in ogni fase: è questo, per noi, il punto di forza di un arredo davvero su misura.</p>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h3>Progettazione</h3><p>Nel primo incontro definiamo esigenze, tipo di arredo, materiale e finitura. Il progetto viene presentato e messo a punto sugli ambienti.</p></div>
+      <div class="step"><div class="n">02</div><h3>Sopralluogo e misure</h3><p>Sopralluogo in cantiere con misurazioni e sagomature dei particolari, poi sviluppo e produzione nel nostro laboratorio.</p></div>
+      <div class="step"><div class="n">03</div><h3>In laboratorio</h3><p>Puoi vedere l'arredo allo stato grezzo o completo e chiedere modifiche prima della finitura.</p></div>
+      <div class="step"><div class="n">04</div><h3>Posa e assistenza</h3><p>Dopo la posa l'arredo viene collaudato, regolato e rifinito nei dettagli. L'assistenza interviene in tempi brevi su chiamata.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="finiture">
+  <div class="wrap fin">
+    <div>
+      <div class="kick">Finiture</div>
+      <h2 class="h2">Il legno che preferisci, la finitura che cerchi</h2>
+      <p class="lead">Offriamo una scelta completa di tipi di legno e una gamma di finiture, anche su campione.</p>
+      <div class="ctas" style="margin-top:28px"><a class="btn btn-d" href="#p-finiture">Scopri le finiture</a></div>
+    </div>
+    <div class="flist">
+      <div class="fi"><span class="sw" style="background:linear-gradient(135deg,#c79a63,#8d5f33)"></span><div><h3>Verniciature trasparenti</h3><p>Poliesteri satinati e lucidi.</p></div></div>
+      <div class="fi"><span class="sw" style="background:linear-gradient(135deg,#f4efe6,#d9d0c2)"></span><div><h3>Laccature</h3><p>Opache, satinate e lucide in poliestere, pennellate e anticate.</p></div></div>
+      <div class="fi"><span class="sw" style="background:linear-gradient(135deg,#d8c08e,#8f7440)"></span><div><h3>Metalliche</h3><p>Finiture metalliche su campione.</p></div></div>
+      <div class="fi"><span class="sw" style="background:linear-gradient(135deg,#e7ecee,#9aa7ad)"></span><div><h3>Cristalli e resine al quarzo</h3><p>Su campione.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap g">
+    <div>
+      <div class="kick">L'azienda</div>
+      <h2 class="h2">Una famiglia di falegnami dal 1955</h2>
+      <p class="txt">La falegnameria artigiana Giulio Bortolami nasce nel 1955 e cresce nel tempo grazie a Giulio Bortolami e ai figli Francesco e Gabriele, con esperienza nella falegnameria e nella progettazione di arredi su misura.</p>
+      <p class="txt">Restiamo fedeli alla tradizione artigianale, con tecnologie e finiture moderne: il nostro laboratorio di Padova è attrezzato con macchinari all'avanguardia. Progettiamo in proprio e collaboriamo con diversi studi di architettura d'interni in Italia, eseguendo e installando arredi per loro conto.</p>
+      <div class="names"><span>Giulio</span><span>Francesco</span><span>Gabriele</span></div>
+    </div>
+    <div class="award">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 13.8L7 22l5-3 5 3-1.5-8.2"/></svg>
+      <b>Premio Città di Padova</b>
+      <span>Assegnato nel 2000 dall'Associazione Antichi Mestieri.</span>
+      <div class="sep"></div>
+      <div class="c"><b>Privati ed enti pubblici</b><span>Arredi di interni su misura, curati nel design.</span></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-bottom:0">
+  <div class="wrap">
+    <div class="cta">
+      <div><h2>Hai un progetto da realizzare su misura?</h2><p>Raccontaci il tuo ambiente: fissiamo un primo incontro per definire arredo, materiale e finitura.</p></div>
+      <div class="ctas"><a class="btn btn-w" href="mailto:info@falegnameriabortolami.com?subject=Richiesta%20informazioni%20arredo%20su%20misura">Scrivi una email</a><a class="btn btn-l" href="tel:+390498713694">049 8713694</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="contatti">
+  <div class="wrap contact">
+    <div>
+      <div class="kick">Contatti</div>
+      <h2 class="h2" style="margin-bottom:22px">Il laboratorio a Padova</h2>
+      <div class="row"><span>Indirizzo</span><div>Via Tirana, 5/1<br>35138 Padova</div></div>
+      <div class="row"><span>Telefono</span><div><a href="tel:+390498713694">049 8713694</a></div></div>
+      <div class="row"><span>Fax</span><div>049 8735477</div></div>
+      <div class="row"><span>Email</span><div><a href="mailto:info@falegnameriabortolami.com">info@falegnameriabortolami.com</a></div></div>
+      <div class="row"><span>Orari</span><div>Lunedì–venerdì 8:00–12:00 e 14:30–18:30<br>Sabato e domenica chiuso</div></div>
+    </div>
+    <div class="map"><iframe title="Mappa della sede della Falegnameria Bortolami" loading="lazy" src="https://www.google.com/maps?q=Via+Tirana+5%2F1%2C+35138+Padova+PD&amp;output=embed"></iframe></div>
+  </div>
+</section>
+
+</main>
+
+<main id="wip" class="wip" hidden>
+  <div>
+    <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l14-14 4 4L7 21H3z"/><path d="M14 6l4 4M6 14l2 2M9 11l2 2"/></svg></div>
+    <div class="kick" id="wip-k">Falegnameria Bortolami</div>
+    <h1>Pagina in costruzione</h1>
+    <p>Questa sezione sarà disponibile nel nuovo sito completo. Nel frattempo chiamaci o scrivici.</p>
+    <div class="ctas"><a class="btn btn-d" href="#">← Torna alla home</a><a class="btn btn-b" href="tel:+390498713694">Chiama 049 8713694</a></div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>Falegnameria Artigiana Giulio Bortolami s.n.c. · Via Tirana 5/1, 35138 Padova</div>
+    <div>Bozza di proposta grafica · non è il sito ufficiale</div>
+  </div>
+</footer>
+
+<a class="fab" href="tel:+390498713694"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Chiama</a>
+
+<script>
+(function(){
+  var titles={"p-azienda":"Azienda","p-galleria":"Galleria","p-finiture":"Finiture","p-contatti":"Contatti","p-arredo-bagno":"Arredo bagno","p-arredo-cucine":"Arredo cucine","p-spazi-interni":"Spazi interni","p-spazi-esterni":"Spazi esterni","p-arredamento-pubblico":"Arredamento pubblico"};
+  var home=document.getElementById('home'),wip=document.getElementById('wip'),menu=document.getElementById('menu');
+  function route(){var h=location.hash.slice(1);menu.classList.remove('open');
+    if(titles[h]){home.hidden=true;wip.hidden=false;document.getElementById('wip-k').textContent=titles[h];window.scrollTo(0,0);}
+    else{home.hidden=false;wip.hidden=true;}}
+  window.addEventListener('hashchange',route);route();
+})();
+</script>
+</body>
+</html>
