@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bozza di proposta · Autocarrozzeria Domanin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--fh:'Archivo';--fb:'Archivo';--ink:#151515;--muted:#5c5c5c;--bg:#fafafa;--card:#fff;--line:#e4e4e4;--soft:#fff3cc;--acc:#ffc72c;--onAcc:#151515;--r:4px;--bar:#151515;--barInk:#b5b5b5;--barLink:#ffc72c;--hdr:rgba(255,255,255,.96);--hdrSolid:#fff;--hdrLine:#e4e4e4;--hdrInk:#151515;--hdrMuted:#6a6a6a;--fLine:rgba(255,255,255,.14);--fBg:rgba(255,255,255,.05);--fIc:#ffc72c;--ctaBg:#ffc72c;--ctaInk:#151515;--ctaBtn:#151515;--ctaBtnInk:#ffc72c;--foot:#151515;--footInk:#9a9a9a}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb),system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+svg{display:block}img{display:block;max-width:100%}
+[hidden]{display:none!important}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--fh),Georgia,serif;line-height:1.12}
+.proposal{background:var(--bar);color:var(--barInk);font-size:13px;text-align:center;padding:9px 16px}
+.proposal a{color:var(--barLink);text-decoration:underline}
+header{position:sticky;top:0;z-index:50;background:var(--hdr);backdrop-filter:blur(8px);border-bottom:1px solid var(--hdrLine)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px;position:relative}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand img{height:48px;width:auto;max-width:160px;object-fit:contain}
+.brand b{display:block;white-space:nowrap;color:var(--hdrInk);font-family:var(--fh);font-size:20px;line-height:1.15}
+.brand small{display:block;font-size:12.5px;color:var(--hdrMuted)}
+.menu{display:flex;gap:28px;font-size:15px;font-weight:500;color:var(--hdrInk)}
+.menu a{padding:4px 0;border-bottom:2px solid transparent}.menu a:hover{border-color:var(--acc)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 24px;border-radius:var(--r);font-weight:600;font-size:15px;transition:.2s;white-space:nowrap;border:1.5px solid transparent;cursor:pointer}
+.btn svg{width:18px;height:18px}
+.btn-a{background:var(--acc);color:var(--onAcc)}.btn-a:hover{filter:brightness(.92)}
+.btn-o{border-color:currentColor}.btn-o:hover{background:rgba(127,127,127,.12)}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:6px;color:var(--hdrInk)}
+.burger svg{width:28px;height:28px}
+@media(max-width:940px){.menu{display:none}.burger{display:block}.nav .btn{padding:10px 14px;font-size:14px}
+.menu.open{display:flex;position:absolute;top:76px;left:-20px;right:-20px;flex-direction:column;gap:0;background:var(--hdrSolid);border-bottom:1px solid var(--hdrLine)}
+.menu.open a{padding:16px 20px;border-top:1px solid var(--hdrLine)}}
+@media(max-width:560px){.brand small{display:none}.nav .btn .t{display:none}.brand b{font-size:17px;white-space:normal}.brand img{height:40px}}
+section{padding:88px 0}
+@media(max-width:620px){section{padding:64px 0}}
+.kick{color:var(--acc);font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.h2{font-size:clamp(28px,3.8vw,44px);max-width:760px}
+.lead{color:var(--muted);font-size:17px;max-width:680px;margin-top:14px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+@media(max-width:940px){.cards{grid-template-columns:1fr 1fr}}@media(max-width:620px){.cards{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 40px -28px rgba(0,0,0,.45)}
+.cimg{position:relative;aspect-ratio:16/10;background:var(--soft);display:grid;place-items:center;color:var(--acc);overflow:hidden}
+.cimg>svg{width:56px;height:56px;opacity:.75}
+.cimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.92) contrast(1.03)}
+.cbody{padding:24px;flex:1}
+.ci{width:48px;height:48px;border-radius:var(--r);background:var(--soft);color:var(--acc);display:grid;place-items:center;margin-bottom:14px}
+.ci svg{width:24px;height:24px}
+.cbody h3{font-size:22px;margin-bottom:8px}
+.cbody p{color:var(--muted);font-size:15px}
+.more{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-weight:600;font-size:14px;color:var(--acc)}
+.more svg{width:16px;height:16px}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:40px}
+.feat{padding:26px;border-radius:var(--r);border:1px solid var(--fLine);background:var(--fBg)}
+.feat svg{width:30px;height:30px;color:var(--fIc);margin-bottom:12px}
+.feat b{display:block;font-family:var(--fh);font-size:20px;margin-bottom:6px}
+.feat span{font-size:15px;opacity:.85}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px}
+@media(max-width:820px){.gal{grid-template-columns:1fr 1fr}}
+.gal figure{position:relative;aspect-ratio:1;overflow:hidden;border-radius:var(--r);background:var(--soft)}
+.gal img{width:100%;height:100%;object-fit:cover;filter:saturate(.92);transition:.4s}
+.gal figure:hover img{transform:scale(1.04)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 10px;font-size:13px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+.cta{border-radius:var(--r);padding:52px;display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap;background:var(--ctaBg);color:var(--ctaInk)}
+@media(max-width:560px){.cta{padding:34px 22px}}
+.cta h2{font-size:clamp(26px,3.3vw,38px);max-width:620px}
+.cta p{opacity:.88;margin-top:10px;max-width:540px}
+.cta .btn-w{background:var(--ctaBtn);color:var(--ctaBtnInk)}
+.contact{display:grid;grid-template-columns:1fr 1.15fr;gap:46px}
+@media(max-width:940px){.contact{grid-template-columns:1fr}}
+.row{display:flex;gap:16px;padding:15px 0;border-bottom:1px solid var(--line)}
+.row span{width:104px;flex:none;color:var(--muted);font-size:14px}
+.row div{min-width:0;overflow-wrap:anywhere}
+.row a{font-weight:600;border-bottom:1px solid var(--acc)}
+.map{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);min-height:380px;background:var(--soft)}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+footer{background:var(--foot);color:var(--footInk);font-size:14px;padding:36px 0;margin-top:88px}
+footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.fab{display:none;position:fixed;right:16px;bottom:16px;z-index:60;background:var(--acc);color:var(--onAcc);border-radius:999px;padding:14px 20px;font-weight:700;align-items:center;gap:8px;box-shadow:0 10px 28px -8px rgba(0,0,0,.45)}
+.fab svg{width:18px;height:18px}
+@media(max-width:940px){.fab{display:inline-flex}}
+.wip{min-height:70vh;display:grid;place-items:center;text-align:center;padding:80px 20px}
+.wip .wi{width:74px;height:74px;margin:0 auto 16px;border-radius:var(--r);background:var(--soft);color:var(--acc);display:grid;place-items:center}
+.wip .wi svg{width:36px;height:36px}
+.wip h1{font-size:clamp(34px,5vw,56px);margin:6px 0 14px}
+.wip p{color:var(--muted);max-width:520px;margin:0 auto 28px;font-size:17px}
+.wip .ctas{justify-content:center}
+
+h1,h2,h3{font-weight:900;letter-spacing:-.01em}
+.kick{color:#b8860b}
+.hero{padding:80px 0 90px;background:repeating-linear-gradient(-45deg,#fafafa 0 26px,#f3f3f3 26px 52px)}
+.hero .g{display:grid;grid-template-columns:1.15fr .85fr;gap:52px;align-items:center}
+@media(max-width:940px){.hero .g{grid-template-columns:1fr}.hero{padding:50px 0 60px}}
+.hero .eb{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:18px}
+.hero .eb i{width:28px;height:8px;background:repeating-linear-gradient(-45deg,#151515 0 6px,#ffc72c 6px 12px)}
+.hero h1{font-size:clamp(40px,6vw,74px);line-height:1}
+.hero mark{background:linear-gradient(transparent 58%,#ffc72c 58%);color:inherit;padding:0 4px}
+.hero p{color:var(--muted);font-size:18px;max-width:560px;margin:22px 0 30px}
+.hero .btn-o{color:var(--ink)}
+.gen{background:#151515;color:#fff;border-radius:var(--r);padding:34px;box-shadow:14px 14px 0 #ffc72c}
+.year b{display:block;font-size:84px;font-weight:900;line-height:1;color:#ffc72c}
+.year span{color:#bdbdbd}
+.tl{list-style:none;margin-top:26px;border-left:3px solid #ffc72c;padding-left:20px;display:grid;gap:16px}
+.tl b{display:block;font-size:20px}.tl span{color:#bdbdbd;font-size:15px}
+.srv{background:#fff}
+.svs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:40px}
+@media(max-width:720px){.svs{grid-template-columns:1fr}}
+.sv{display:flex;gap:16px;align-items:flex-start;padding:20px;border:1px solid var(--line);border-left:5px solid #ffc72c;border-radius:var(--r);background:#fff;transition:.2s}
+.sv:hover{background:#fffbea}
+.sv .ci{margin:0;flex:none;color:#151515;background:#ffc72c}
+.sv b{display:block;font-size:19px;font-weight:800;margin-bottom:2px}.sv span{color:var(--muted);font-size:15px}
+.stripe{background:#151515;color:#fff}.stripe .kick{color:#ffc72c}
+.cta .btn-o{color:#151515}
+
+</style>
+</head>
+<body>
+
+<div class="proposal">Bozza di proposta realizzata da Neoverso per il nuovo sito di Autocarrozzeria Domanin · Non è il sito ufficiale · <a href="https://neoverso.it/?a=carrozzeria-domanin">Chi siamo</a></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#"><img src="https://irp.cdn-website.com/d687ff26/dms3rep/multi/opt/logo-carrozzeria_domanin-1920w.png" alt="Logo Autocarrozzeria Domanin" onerror="this.remove()"><span><b>Autocarrozzeria Domanin</b><small>Badia Polesine (RO) · dal 1937</small></span></a>
+    <nav class="menu" id="menu"><a href="#p-chi-siamo">Chi siamo</a><a href="#p-carrozzeria">Carrozzeria</a><a href="#p-soccorso">Soccorso stradale</a><a href="#p-autogru">Noleggio autogrù</a><a href="#p-contatti-pag">Contatti</a></nav>
+    <div style="display:flex;align-items:center;gap:8px">
+      <a class="btn btn-a" href="tel:+39042551744"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span class="t">0425 51744</span></a>
+      <button class="burger" aria-label="Apri il menu" onclick="document.getElementById('menu').classList.toggle('open')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="home">
+
+<section class="hero">
+  <div class="wrap g">
+    <div>
+      <div class="eb"><i></i>Badia Polesine (RO) · dal 1937</div>
+      <h1>Carrozzeria per auto e <mark>veicoli industriali</mark></h1>
+      <p>Tre generazioni di carrozzieri: fondata nel 1937 da nonno Giuseppe, portata avanti da papà Adino e oggi guidata da Fabrizio Domanin. Riparazioni, verniciatura, soccorso stradale H24 e noleggio di autogrù.</p>
+      <div class="ctas"><a class="btn btn-a" href="tel:+39042551744"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Chiama 0425 51744</a><a class="btn btn-o" href="tel:+393479276583">Soccorso H24: 347 9276583</a></div>
+    </div>
+    <div class="gen">
+      <div class="year"><b>1937</b><span>l'anno in cui tutto è cominciato</span></div>
+      <ol class="tl"><li><b>Giuseppe</b><span>fonda la carrozzeria</span></li><li><b>Adino</b><span>porta avanti l'attività</span></li><li><b>Fabrizio</b><span>la guida oggi</span></li></ol>
+    </div>
+  </div>
+</section>
+
+<section id="servizi" class="srv">
+  <div class="wrap">
+    <div class="kick">Servizi</div>
+    <h2 class="h2">Dall'utilitaria al mezzo pesante</h2>
+    <p class="lead">Lavoriamo su automobili e su veicoli industriali piccoli, medi e grandi, con un banco dedicato ai veicoli incidentati leggeri e pesanti.</p>
+    <div class="svs">
+      <a class="sv" href="#p-carrozzeria"><div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 16l1.5-5a2 2 0 0 1 2-1.5h7a2 2 0 0 1 2 1.5L19 16"/><rect x="3" y="16" width="18" height="4" rx="1"/><circle cx="7" cy="20" r="1.5"/><circle cx="17" cy="20" r="1.5"/></svg></div><div><b>Carrozzeria auto</b><span>Riparazione di automobili dopo incidenti e piccoli danni.</span></div></a>
+      <a class="sv" href="#p-industriali"><div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h13v10H1zM14 10h4l3 3v3h-7"/><circle cx="5.5" cy="18" r="2"/><circle cx="17.5" cy="18" r="2"/></svg></div><div><b>Veicoli industriali</b><span>Interventi su veicoli industriali piccoli, medi e grandi.</span></div></a>
+      <a class="sv" href="#p-banco"><div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.7-.7-2.5z"/></svg></div><div><b>Banco per incidentati</b><span>Banco per veicoli incidentati leggeri e pesanti.</span></div></a>
+      <a class="sv" href="#p-verniciatura"><div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h4v4H9zM8 7h6a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1z"/><path d="M17 4h1M19 6h1M17 8h1M19 2h1"/></svg></div><div><b>Verniciatura</b><span>Verniciatura a forno e ad acqua, lucidatura di veicoli o componenti.</span></div></a>
+      <a class="sv" href="#p-cristalli"><div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18l-2 16H5z"/><path d="M8 4l-1 8M16 4l1 8"/></svg></div><div><b>Cristalli e grandine</b><span>Riparazione dei cristalli e dei danni da grandine.</span></div></a>
+      <a class="sv" href="#p-soccorso"><div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><b>Soccorso stradale H24</b><span>Pronti a intervenire 24 ore su 24, 7 giorni su 7.</span></div></a>
+      <a class="sv" href="#p-autogru"><div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5l14-2v4M4 7h16M8 21h-6M10 21H4M18 7v6"/><rect x="16" y="13" width="4" height="3"/></svg></div><div><b>Noleggio autogrù</b><span>Autogrù da 60 tonnellate con conducente.</span></div></a>
+      <a class="sv" href="#p-trasporto"><div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h13v10H1zM14 10h4l3 3v3h-7"/><circle cx="5.5" cy="18" r="2"/><circle cx="17.5" cy="18" r="2"/></svg></div><div><b>Trasporto merci</b><span>Trasporto merci con i nostri veicoli.</span></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="stripe">
+  <div class="wrap">
+    <div class="kick">Perché sceglierci</div>
+    <h2 class="h2">Una carrozzeria di famiglia, attrezzata per ogni mezzo</h2>
+    <div class="feats">
+      <div class="feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 21c0-4 3-6.5 7-6.5s7 2.5 7 6.5"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14.5c3 0 5 2 5 5"/></svg><b>Tre generazioni</b><span>Un mestiere tramandato in famiglia dal 1937.</span></div>
+      <div class="feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h13v10H1zM14 10h4l3 3v3h-7"/><circle cx="5.5" cy="18" r="2"/><circle cx="17.5" cy="18" r="2"/></svg><b>Anche mezzi pesanti</b><span>Banco e attrezzature per veicoli leggeri e pesanti.</span></div>
+      <div class="feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5l14-2v4M4 7h16M8 21h-6M10 21H4M18 7v6"/><rect x="16" y="13" width="4" height="3"/></svg><b>Autogrù con conducente</b><span>Per sollevamenti e recuperi, con un nostro operatore.</span></div>
+      <div class="feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><b>Sempre raggiungibili</b><span>Soccorso stradale 24 ore su 24, 7 giorni su 7.</span></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-bottom:0">
+<div class="wrap">
+  <div class="cta">
+    <div><h2>Un incidente o un mezzo fermo?</h2><p>Chiamate il soccorso stradale: interveniamo 24 ore su 24, 7 giorni su 7.</p></div>
+    <div class="ctas"><a class="btn btn-w" href="tel:+393479276583"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>347 9276583</a><a class="btn btn-o" href="mailto:carrozzeriadomanin@libero.it">Scrivi una email</a></div>
+  </div>
+</div>
+</section>
+
+<section id="contatti">
+  <div class="wrap contact">
+    <div>
+      <div class="kick">Contatti</div>
+      <h2 class="h2" style="margin-bottom:22px">Ci trovate a Badia Polesine</h2>
+      <div class="row"><span>Indirizzo</span><div>Via dell’Artigianato, 134<br>45021 Badia Polesine (RO)</div></div><div class="row"><span>Telefono</span><div><a href="tel:+39042551744">0425 51744</a></div></div><div class="row"><span>Cellulare</span><div><a href="tel:+393479276583">347 9276583</a></div></div><div class="row"><span>Email</span><div><a href="mailto:carrozzeriadomanin@libero.it">carrozzeriadomanin@libero.it</a></div></div><div class="row"><span>Orari</span><div>Lun–Ven 8–12 e 14–19<br>Sabato 8–12 · Domenica chiuso<br>Soccorso stradale H24</div></div>
+    </div>
+    <div class="map"><iframe title="Mappa di Autocarrozzeria Domanin a Badia Polesine" loading="lazy" src="https://www.google.com/maps?q=Via+dell%27Artigianato+134%2C+45021+Badia+Polesine+RO&amp;output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+
+<main id="wip" class="wip" hidden>
+  <div>
+    <div class="wi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 16l1.5-5a2 2 0 0 1 2-1.5h7a2 2 0 0 1 2 1.5L19 16"/><rect x="3" y="16" width="18" height="4" rx="1"/><circle cx="7" cy="20" r="1.5"/><circle cx="17" cy="20" r="1.5"/></svg></div>
+    <div class="kick" id="wip-k">Autocarrozzeria Domanin</div>
+    <h1>Pagina in costruzione</h1>
+    <p>Questa sezione sarà disponibile nel nuovo sito completo. Nel frattempo chiamaci o scrivici.</p>
+    <div class="ctas"><a class="btn btn-o" href="#">← Torna alla home</a><a class="btn btn-a" href="tel:+39042551744">Chiama 0425 51744</a></div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>Autocarrozzeria Domanin di Domanin Fabrizio &amp; C. Sas · Via dell’Artigianato 134, 45021 Badia Polesine (RO) · P.IVA 00986410298</div>
+    <div>Bozza di proposta grafica · non è il sito ufficiale</div>
+  </div>
+</footer>
+
+<a class="fab" href="tel:+39042551744"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Chiama</a>
+
+<script>
+(function(){
+  var titles={"p-chi-siamo": "Chi siamo", "p-carrozzeria": "Carrozzeria", "p-soccorso": "Soccorso stradale", "p-autogru": "Noleggio autogrù", "p-contatti-pag": "Contatti", "p-industriali": "Veicoli industriali", "p-banco": "Banco per incidentati", "p-verniciatura": "Verniciatura", "p-cristalli": "Cristalli e grandine", "p-trasporto": "Trasporto merci"};
+  var home=document.getElementById('home'),wip=document.getElementById('wip'),menu=document.getElementById('menu');
+  function route(){var h=location.hash.slice(1);menu.classList.remove('open');
+    if(titles[h]){home.hidden=true;wip.hidden=false;document.getElementById('wip-k').textContent=titles[h];window.scrollTo(0,0);}
+    else{home.hidden=false;wip.hidden=true;}}
+  window.addEventListener('hashchange',route);route();
+})();
+</script>
+</body>
+</html>
