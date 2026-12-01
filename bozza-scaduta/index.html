@@ -173,10 +173,10 @@ footer a{color:#8A8F9B}
   if(!f.checkValidity()||!document.getElementById('ok').checked){show('Compilate nome, email e sito e spuntate il consenso.');return;}
   if(f._honey.value)return;
   btn.disabled=true;btn.textContent='Invio in corso…';
-  var d={nome:f.nome.value,email:f.email.value,sito:f.sito.value,messaggio:f.messaggio.value,bozza:s||'(non indicata)',_subject:'Bozza eliminata, richiesta di ricontatto'+(s?': '+s:''),_template:'table',_captcha:'false'};
-  fetch('https://formsubmit.co/ajax/info@neoverso.it',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)})
-  .then(function(r){return r.json();})
-  .then(function(j){if(j&&(j.success===true||j.success==='true')){f.style.display='none';document.querySelector('.glass .sub').style.display='none';show('Grazie, richiesta ricevuta. Vi ricontattiamo al più presto.',true);}else{throw 0;}})
+  var u='https://docs.google.com/forms/d/e/1FAIpQLSfjYiex0o2InnI3LMnn-1vxkadNmWIwbs-WJz1EZe9SHuYA5A/formResponse';
+  var q=new URLSearchParams();q.append('entry.316132797',f.nome.value);q.append('entry.649124141',f.email.value);q.append('entry.2069166149',f.sito.value);q.append('entry.602150334',f.messaggio.value);q.append('entry.1540208450',s||'(non indicata)');
+  fetch(u,{method:'POST',mode:'no-cors',body:q})
+  .then(function(){f.style.display='none';document.querySelector('.glass .sub').style.display='none';show('Grazie, richiesta ricevuta. Vi ricontattiamo al più presto.',true);})
   .catch(function(){btn.disabled=false;btn.textContent='Voglio il nuovo sito';show('Non siamo riusciti a inviare il modulo. Scriveteci a info@neoverso.it: il link qui sotto apre una mail già pronta.');});
  });
 })();
