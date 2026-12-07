@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bozza di proposta · Rolling Paint</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chivo:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#f3efe8;--muted:#a9a3ad;--bg:#121115;--panel:#1b1a20;--panel-2:#24222b;--red:#e2333f;--red-d:#bf2430;--gold:#f2a93b;--violet:#6d3bd6;--line:rgba(255,255,255,.09)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Chivo,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.02;letter-spacing:.01em;text-transform:uppercase}
+[hidden]{display:none!important}
+.proposal{background:#000;color:#ddd;font-size:13px;text-align:center;padding:9px 16px}
+.proposal b{color:#fff}
+.proposal a{color:#fff;text-decoration:underline}
+
+header{position:sticky;top:0;z-index:50;background:rgba(18,17,21,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px;gap:20px}
+.brand{font:400 26px/1 Anton,sans-serif;letter-spacing:.04em;text-transform:uppercase;display:flex;flex-direction:column}
+.brand span{background:linear-gradient(90deg,var(--red),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand small{font:500 11.5px Chivo,sans-serif;letter-spacing:.14em;color:var(--muted);margin-top:4px}
+.menu{display:flex;gap:26px;font-size:15px;font-weight:500;color:#d9d4dd}
+.menu a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:700;font-size:15px;transition:.2s;white-space:nowrap}
+.btn-r{background:var(--red);color:#fff}.btn-r:hover{background:var(--red-d)}
+.btn-g{background:var(--gold);color:#1b1205}.btn-g:hover{background:#e0962a}
+.btn-line{border:1.5px solid rgba(255,255,255,.45);color:#fff}.btn-line:hover{background:rgba(255,255,255,.07)}
+.burger{display:none;background:none;border:0;font-size:26px;cursor:pointer;padding:6px;color:#fff}
+@media(max-width:940px){.menu{display:none}.burger{display:block}.nav .btn{padding:10px 14px;font-size:14px}
+.menu.open{display:flex;position:absolute;top:74px;left:0;right:0;flex-direction:column;gap:0;background:var(--panel);border-bottom:1px solid var(--line)}
+.menu.open a{padding:16px 24px;border-top:1px solid var(--line)}}
+@media(max-width:540px){.brand{font-size:22px}.brand small{font-size:9.5px;letter-spacing:.06em;white-space:nowrap}.nav .btn .t{display:none}}
+
+/* hero centrato: vernice metallizzata */
+.hero{position:relative;overflow:hidden;text-align:center;padding:120px 0 110px;
+  background:
+   radial-gradient(ellipse 60% 55% at 15% 20%,rgba(226,51,63,.55),transparent 70%),
+   radial-gradient(ellipse 55% 50% at 88% 30%,rgba(109,59,214,.45),transparent 70%),
+   radial-gradient(ellipse 70% 50% at 50% 110%,rgba(242,169,59,.35),transparent 70%),
+   #121115}
+.hero::before{content:"";position:absolute;inset:0;opacity:.5;
+  background-image:radial-gradient(rgba(255,255,255,.55) .6px,transparent .9px),radial-gradient(rgba(255,215,160,.4) .6px,transparent .9px);
+  background-size:7px 7px,11px 11px;background-position:0 0,3px 5px;mix-blend-mode:overlay}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,var(--bg))}
+.hero .wrap{position:relative;z-index:1}
+.tag{display:inline-flex;gap:8px;align-items:center;background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.18);padding:7px 14px;border-radius:999px;font-size:13px;margin-bottom:26px;color:#e6e0e8}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--gold);display:inline-block}
+.hero h1{font-size:clamp(48px,8.4vw,112px);max-width:1000px;margin:0 auto}
+.hero h1 .o{color:transparent;-webkit-text-stroke:2px #fff}
+.hero h1 .g{background:linear-gradient(90deg,var(--gold),#ffd98f,var(--red));-webkit-background-clip:text;background-clip:text;color:transparent}
+.pin{display:block;width:min(420px,80%);height:34px;margin:22px auto 0;color:var(--gold)}
+.hero p{font-size:19px;max-width:640px;margin:18px auto 34px;color:#ddd6e0}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero .ctas{justify-content:center}
+.facts{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:56px}
+.facts div{background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:16px 24px;min-width:180px}
+.facts b{display:block;font:400 28px/1.1 Anton,Impact,sans-serif;text-transform:uppercase;color:#fff}
+.facts span{font-size:13.5px;color:#c4bec8}
+@media(max-width:540px){.facts div{flex:1 1 100%}}
+
+section{padding:96px 0}
+.kick{color:var(--gold);font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:12px}
+.h2{font-size:clamp(38px,5vw,64px);max-width:760px}
+.h2 span{color:var(--red)}
+.lead{color:var(--muted);font-size:17px;max-width:600px;margin-top:14px}
+
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:48px}
+@media(max-width:1020px){.svc{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.svc{grid-template-columns:1fr}}
+.card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px 24px;overflow:hidden;transition:.25s;display:flex;flex-direction:column}
+.card::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--c,var(--red))}
+.card::after{content:"";position:absolute;right:-60px;top:-60px;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle,var(--c,var(--red)),transparent 70%);opacity:.22}
+.card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,.2)}
+.card svg{width:46px;height:46px;color:var(--c,var(--red));margin-bottom:18px;position:relative}
+.card h3{font-size:30px;margin-bottom:10px}
+.card p{color:var(--muted);font-size:15.5px;flex:1}
+.card ul{list-style:none;margin-top:16px;font-size:14px}
+.card li{padding:7px 0;border-top:1px solid var(--line)}
+.card li::before{content:"● ";color:var(--c,var(--red));font-size:10px;vertical-align:2px}
+
+.custom{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}
+.custom-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+@media(max-width:940px){.custom-grid{grid-template-columns:1fr;gap:40px}}
+.swatches{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.swatches i{aspect-ratio:1;border-radius:50%;box-shadow:inset -10px -14px 24px rgba(0,0,0,.45),inset 8px 10px 18px rgba(255,255,255,.35),0 14px 30px -14px rgba(0,0,0,.8)}
+.swatches i:nth-child(1){background:radial-gradient(circle at 35% 30%,#ff7a83,#c41626 60%,#5d0710)}
+.swatches i:nth-child(2){background:radial-gradient(circle at 35% 30%,#ffe0a3,#ef9a1d 60%,#7a4205)}
+.swatches i:nth-child(3){background:radial-gradient(circle at 35% 30%,#b9a0ff,#6d3bd6 60%,#271060)}
+.swatches i:nth-child(4){background:radial-gradient(circle at 35% 30%,#8fe6ff,#1592c4 60%,#06364d)}
+.swatches i:nth-child(5){background:radial-gradient(circle at 35% 30%,#f4f4f4,#8c8c94 60%,#2b2b31)}
+.swatches i:nth-child(6){background:radial-gradient(circle at 35% 30%,#9ff2b4,#1f9e4a 60%,#0a3d1c)}
+@media(max-width:940px){.swatches{max-width:360px}}
+
+.why-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}
+@media(max-width:940px){.why-grid{grid-template-columns:1fr;gap:36px}}
+.since{font:400 clamp(110px,16vw,190px)/.85 Anton,Impact,sans-serif;background:linear-gradient(180deg,#fff,#6c6672);-webkit-background-clip:text;background-clip:text;color:transparent}
+.since small{display:block;font:700 14px Chivo,sans-serif;letter-spacing:.2em;color:var(--gold);-webkit-text-fill-color:var(--gold);margin-top:14px}
+.points{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+@media(max-width:600px){.points{grid-template-columns:1fr}}
+.pt{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.pt b{display:block;font-size:17px;margin-bottom:4px}
+.pt span{color:var(--muted);font-size:15px}
+.pt .ic{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:rgba(226,51,63,.16);color:var(--red);font-weight:700;margin-bottom:10px}
+
+.cta{background:linear-gradient(120deg,var(--red),#8e1530 55%,var(--violet));border-radius:24px;padding:56px;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.cta h2{font-size:clamp(32px,4vw,50px);max-width:620px}
+.cta p{color:#ffdfe2;margin-top:10px}
+@media(max-width:540px){.cta{padding:40px 24px}}
+
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:48px}
+@media(max-width:940px){.contact{grid-template-columns:1fr}}
+.row{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.row span{width:100px;flex:none;color:var(--muted);font-size:14px}
+.row a:hover{color:var(--gold)}
+.map{border-radius:18px;overflow:hidden;border:1px solid var(--line);min-height:360px}
+.map iframe{width:100%;height:100%;min-height:360px;border:0;display:block;filter:grayscale(.3) contrast(1.05)}
+
+footer{background:#0a0a0c;color:#8f8996;font-size:14px;padding:38px 0;margin-top:96px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.fab{display:none;position:fixed;right:16px;bottom:16px;z-index:60;background:var(--red);color:#fff;border-radius:999px;padding:14px 20px;font-weight:700;box-shadow:0 10px 28px -8px rgba(0,0,0,.7)}
+@media(max-width:940px){.fab{display:inline-flex}}
+
+.wip{min-height:70vh;display:grid;place-items:center;text-align:center;padding:80px 24px}
+.wip .ic{font-size:52px;margin-bottom:8px}
+.wip h1{font-size:clamp(44px,6vw,76px);margin:6px 0 14px}
+.wip p{color:var(--muted);max-width:520px;margin:0 auto 28px;font-size:17px}
+.wip .ctas{justify-content:center}
+</style>
+</head>
+<body>
+
+<div class="proposal">Bozza di proposta realizzata da Neoverso per il nuovo sito di Rolling Paint · Non è il sito ufficiale · <a href="https://neoverso.it/?a=rolling-paint">Chi siamo</a></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#"><span>Rolling Paint</span><small>CARROZZERIA · CUSTOM · OFFICINA</small></a>
+    <nav class="menu" id="menu">
+      <a href="#p-chi-siamo">Chi siamo</a>
+      <a href="#p-carrozzeria">Carrozzeria</a>
+      <a href="#p-custom">Custom Paint</a>
+      <a href="#p-autofficina">Autofficina</a>
+      <a href="#p-contatti">Contatti</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:8px">
+      <a class="btn btn-r" href="tel:+39041486170">☎ <span class="t">041 486170</span></a>
+      <button class="burger" aria-label="Apri il menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="home">
+
+<section class="hero">
+  <div class="wrap">
+    <div class="tag"><i></i> Santa Maria di Sala (VE) · dal 2008</div>
+    <h1>Carrozzeria, <span class="o">officina</span> e <span class="g">verniciatura custom</span></h1>
+    <svg class="pin" viewBox="0 0 420 34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+      <path d="M10 17h140c18 0 24-12 40-12s22 12 20 12-4-12 20-12 22 12 40 12h140"/>
+      <path d="M150 17c18 0 24 12 40 12s22-12 20-12-4 12 20 12 22-12 40-12"/>
+      <circle cx="210" cy="17" r="3" fill="currentColor"/>
+    </svg>
+    <p>Ripariamo danni di piccola o grande entità, di carrozzeria e di meccanica, e personalizziamo la verniciatura di auto e moto: siamo specializzati nel settore custom.</p>
+    <div class="ctas">
+      <a class="btn btn-r" href="tel:+39041486170">☎ Chiama per un preventivo</a>
+      <a class="btn btn-line" href="mailto:rollingpaint@libero.it?subject=Richiesta%20informazioni">✉ Scrivici</a>
+    </div>
+    <div class="facts">
+      <div><b>Dal 2008</b><span>a Santa Maria di Sala</span></div>
+      <div><b>Auto e moto</b><span>verniciatura personalizzata</span></div>
+      <div><b>Preventivo</b><span>gratuito</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="servizi" style="padding-top:60px">
+  <div class="wrap">
+    <div class="kick">Cosa facciamo</div>
+    <h2 class="h2">Tutto per la tua auto, <span>in un unico posto</span></h2>
+    <p class="lead">Carrozzeria, meccanica e verniciatura custom sotto lo stesso tetto, con soccorso stradale quando serve.</p>
+    <div class="svc">
+      <div class="card" style="--c:#e2333f">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 30v-6l5-9h22l7 9h2a2 2 0 012 2v4"/><circle cx="14" cy="31" r="4"/><circle cx="35" cy="31" r="4"/><path d="M18 31h13M6 30h4"/><path d="M26 15v9H11"/></svg>
+        <h3>Carrozzeria</h3><p>Riparazione dei danni di carrozzeria, di piccola o grande entità.</p>
+        <ul><li>Preventivo gratuito</li><li>Possibilità di auto sostitutiva</li><li>Consulenza per pratiche assicurative</li></ul></div>
+      <div class="card" style="--c:#f2a93b">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6h12v10H14z"/><path d="M26 9h6l4 4v4M20 16v6"/><path d="M15 22h10l2 20H13z"/><path d="M38 22c0 3-3 4-3 7a3 3 0 006 0c0-3-3-4-3-7z"/></svg>
+        <h3>Custom Paint</h3><p>Personalizzazione nella verniciatura di auto e moto: il settore custom è la nostra specialità.</p>
+        <ul><li>Auto</li><li>Moto</li></ul></div>
+      <div class="card" style="--c:#8a63f0">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M30 8a9 9 0 00-11 11L7 31a4 4 0 006 6l12-12a9 9 0 0011-11l-6 6-5-1-1-5z"/></svg>
+        <h3>Autofficina</h3><p>Riparazione della parte meccanica, per interventi di piccola o grande entità.</p></div>
+      <div class="card" style="--c:#2bb3e0">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 32V20h16v12M20 24h10l6 8h8v0"/><path d="M4 32h40"/><circle cx="11" cy="35" r="3.5"/><circle cx="36" cy="35" r="3.5"/><path d="M20 20l10-10 4 4"/></svg>
+        <h3>Soccorso stradale</h3><p>Servizio di carroattrezzi e soccorso stradale.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="custom">
+  <div class="wrap custom-grid">
+    <div>
+      <div class="kick">Custom Paint</div>
+      <h2 class="h2">La tua moto, <span>il tuo colore</span></h2>
+      <p class="lead">Siamo specializzati nel settore custom: chiamaci per parlare della personalizzazione della tua auto o della tua moto.</p>
+      <div class="ctas" style="margin-top:28px"><a class="btn btn-g" href="tel:+39041486170">☎ Parliamone</a></div>
+    </div>
+    <div class="swatches" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap why-grid">
+    <div class="since">2008<small>DA ALLORA, AL TUO SERVIZIO</small></div>
+    <div>
+      <div class="kick">Perché sceglierci</div>
+      <h2 class="h2">Un solo posto, <span>meno pensieri</span></h2>
+      <div class="points">
+        <div class="pt"><span class="ic">1</span><b>Carrozzeria e meccanica insieme</b><span>Un unico punto di riferimento per i danni di carrozzeria e per la parte meccanica.</span></div>
+        <div class="pt"><span class="ic">2</span><b>Preventivo gratuito</b><span>Ti diciamo prima quanto costa la riparazione.</span></div>
+        <div class="pt"><span class="ic">3</span><b>Auto sostitutiva</b><span>Possibilità di auto sostitutiva mentre la tua è in carrozzeria.</span></div>
+        <div class="pt"><span class="ic">4</span><b>Pratiche assicurative</b><span>Ti diamo una mano con la consulenza per le pratiche assicurative.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="cta">
+    <div><h2>Hai un danno da riparare o un'idea per la tua moto?</h2><p>Chiamaci: il preventivo è gratuito.</p></div>
+    <div class="ctas"><a class="btn btn-g" href="tel:+39041486170">☎ 041 486170</a><a class="btn btn-line" href="mailto:rollingpaint@libero.it?subject=Richiesta%20preventivo">✉ Scrivici</a></div>
+  </div>
+</div>
+
+<section id="contatti">
+  <div class="wrap contact">
+    <div>
+      <div class="kick">Contatti</div>
+      <h2 class="h2" style="margin-bottom:22px">Dove siamo</h2>
+      <div class="row"><span>Indirizzo</span><div>Via Desman, 107/C<br>Santa Maria di Sala (VE)</div></div>
+      <div class="row"><span>Telefono</span><div><a href="tel:+39041486170"><b>041 486170</b></a></div></div>
+      <div class="row"><span>Eddy</span><div><a href="tel:+393472799937">347 279 9937</a></div></div>
+      <div class="row"><span>Loris</span><div><a href="tel:+393498354736">349 835 4736</a></div></div>
+      <div class="row"><span>Email</span><div><a href="mailto:rollingpaint@libero.it">rollingpaint@libero.it</a></div></div>
+    </div>
+    <div class="map"><iframe title="Mappa" loading="lazy" src="https://www.google.com/maps?q=Via+Desman+107%2FC,+Santa+Maria+di+Sala+VE&amp;output=embed"></iframe></div>
+  </div>
+</section>
+
+</main>
+
+<main id="wip" class="wip" hidden>
+  <div>
+    <div class="ic">🛠️</div>
+    <div class="kick" id="wip-k">Rolling Paint</div>
+    <h1>Pagina in costruzione</h1>
+    <p>Questa sezione sarà disponibile nel nuovo sito completo. Nel frattempo chiamaci per un preventivo gratuito.</p>
+    <div class="ctas"><a class="btn btn-line" href="#">← Torna alla home</a><a class="btn btn-r" href="tel:+39041486170">☎ 041 486170</a></div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>Rolling Paint · Via Desman 107/C, Santa Maria di Sala (VE)</div>
+    <div>Bozza di proposta grafica · non è il sito ufficiale</div>
+  </div>
+</footer>
+
+<a class="fab" href="tel:+39041486170">☎ Chiama</a>
+
+<script>
+(function(){
+  var titles={"p-chi-siamo":"Chi siamo","p-carrozzeria":"Carrozzeria","p-custom":"Custom Paint","p-autofficina":"Autofficina","p-contatti":"Contatti"};
+  var home=document.getElementById('home'),wip=document.getElementById('wip'),menu=document.getElementById('menu');
+  function route(){var h=location.hash.slice(1);menu.classList.remove('open');
+    if(titles[h]){home.hidden=true;wip.hidden=false;document.getElementById('wip-k').textContent=titles[h];window.scrollTo(0,0);}
+    else{home.hidden=false;wip.hidden=true;}}
+  window.addEventListener('hashchange',route);route();
+})();
+</script>
+</body>
+</html>

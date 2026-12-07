@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bozza di proposta · Autocarrozzeria 2F</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#121417;--bg2:#1a1d21;--panel:#20242a;--line:rgba(255,255,255,.09);--ink:#eef1f4;--muted:#a3abb5;--red:#d8262f;--red-d:#b51d25;--chrome:#c9cfd6;--paper:#f4f5f7;--dark-ink:#14171b;--dark-muted:#5c6571}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:Barlow,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Saira Condensed",sans-serif;line-height:1.02;letter-spacing:.005em;text-transform:uppercase}
+[hidden]{display:none!important}
+
+.top{position:sticky;top:0;z-index:50}
+.proposal{background:#000;color:#ddd;font-size:13px;text-align:center;padding:9px 16px;line-height:1.45}
+.proposal strong{color:#fff;font-weight:600}
+.proposal a{color:#fff;text-decoration:underline}
+header{position:relative;background:rgba(18,20,23,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px;gap:20px}
+.brand{display:flex;align-items:center;gap:14px;min-width:0}
+.brand .logo{background:#fff;border-radius:6px;padding:5px 9px;display:flex;align-items:center}
+.brand .logo img{height:36px;width:auto}
+.brand .nm{font:800 22px/1 "Saira Condensed";letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+.brand .nm em{font-style:normal;color:var(--red)}
+.brand small{display:block;font:500 12px Barlow;color:var(--muted);letter-spacing:.02em;text-transform:none;margin-top:3px}
+.menu{display:flex;gap:28px;font-size:15px;font-weight:600;color:#cfd5dc;letter-spacing:.02em}
+.menu a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:4px;font-weight:700;font-size:15px;transition:.2s;white-space:nowrap;letter-spacing:.02em}
+.btn-r{background:var(--red);color:#fff}.btn-r:hover{background:var(--red-d)}
+.btn-line{border:1.5px solid rgba(255,255,255,.45);color:#fff}.btn-line:hover{background:rgba(255,255,255,.07)}
+.btn-dk{background:var(--dark-ink);color:#fff}
+.burger{display:none;background:none;border:0;font-size:26px;cursor:pointer;padding:6px;color:#fff}
+@media(max-width:940px){.menu{display:none}.burger{display:block}.nav .btn{padding:10px 14px;font-size:14px}
+.menu.open{display:flex;position:absolute;top:74px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg2);border-bottom:1px solid var(--line)}
+.menu.open a{padding:16px 24px;border-top:1px solid var(--line)}}
+@media(max-width:560px){.brand small{display:none}.nav .btn .t{display:none}.brand .logo{display:none}.brand .nm{font-size:18px;letter-spacing:.01em}}
+
+/* HERO: testo a sinistra, pannello grafico "1961" a destra */
+.hero{position:relative;overflow:hidden;padding:96px 0 88px;background:
+  radial-gradient(900px 500px at 85% 20%,rgba(216,38,47,.18),transparent 60%),
+  linear-gradient(180deg,#15181c,#101215)}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 46px,rgba(255,255,255,.025) 46px 48px);pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.25fr .9fr;gap:56px;align-items:center}
+@media(max-width:940px){.hero-grid{grid-template-columns:1fr;gap:44px}}
+.tag{display:inline-flex;gap:10px;align-items:center;border-left:3px solid var(--red);padding:4px 12px;font-size:14px;color:#cfd5dc;margin-bottom:22px;background:rgba(255,255,255,.04)}
+.hero h1{font-size:clamp(38px,5.6vw,72px);font-weight:800}
+.hero h1 span{color:var(--red)}
+.hero p{font-size:19px;max-width:580px;margin:22px 0 32px;color:#c3cad2}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.badge{position:relative;border:1px solid var(--line);background:linear-gradient(160deg,#22262c,#16191d);border-radius:6px;padding:34px 30px;overflow:hidden}
+.badge::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border:28px solid rgba(216,38,47,.14);border-radius:50%}
+.badge .yr{font:800 clamp(80px,11vw,132px)/.9 "Saira Condensed";color:transparent;-webkit-text-stroke:2px var(--chrome);letter-spacing:.02em}
+.badge .yr-l{font:700 15px Barlow;letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin-bottom:6px}
+.badge ul{list-style:none;margin-top:22px;display:grid;gap:12px}
+.badge li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;color:#d5dbe1}
+.badge li b{color:#fff}
+.badge li svg{flex:none;margin-top:3px}
+
+section{padding:96px 0;scroll-margin-top:110px}
+.kick{color:var(--red);font-weight:700;font-size:13px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:10px}
+.h2{font-size:clamp(36px,4.4vw,56px);font-weight:800;max-width:720px}
+.lead{color:var(--muted);font-size:17px;max-width:620px;margin-top:14px}
+
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:48px;background:var(--line);border:1px solid var(--line)}
+@media(max-width:940px){.svc{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.svc{grid-template-columns:1fr}}
+.card{background:var(--bg2);padding:30px 28px;transition:.25s;position:relative}
+.card:hover{background:#22262c}
+.card .ic{width:50px;height:50px;border-radius:4px;background:rgba(216,38,47,.12);display:grid;place-items:center;margin-bottom:18px}
+.card h3{font-size:27px;font-weight:700;margin-bottom:8px}
+.card p{color:var(--muted);font-size:15px}
+.card ul{list-style:none;margin-top:14px;font-size:15px;color:#d5dbe1}
+.card li{padding:6px 0;border-top:1px solid var(--line);display:flex;gap:10px}
+.card li::before{content:"";flex:none;width:10px;height:2px;background:var(--red);margin-top:12px}
+
+.why{background:var(--paper);color:var(--dark-ink)}
+.why .lead{color:var(--dark-muted)}
+.why-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}
+@media(max-width:940px){.why-grid{grid-template-columns:1fr;gap:40px}}
+.ph-frame{position:relative;max-width:420px;width:100%;justify-self:center}
+.ph-frame::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:3px solid var(--red);border-radius:4px}
+.ph-frame .ph{position:relative;aspect-ratio:4/3;border-radius:4px;overflow:hidden;background:linear-gradient(135deg,#2a2f36,#14171b)}
+.ph-frame .ph img{width:100%;height:100%;object-fit:cover;filter:contrast(1.05) saturate(1.05)}
+.ph-frame .cap{position:relative;margin-top:40px;font-size:14px;color:var(--dark-muted)}
+.points{margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:26px 30px}
+@media(max-width:600px){.points{grid-template-columns:1fr}}
+.pt b{display:block;font:700 22px/1.1 "Saira Condensed";text-transform:uppercase;margin-bottom:6px}
+.pt b i{font-style:normal;color:var(--red);margin-right:6px}
+.pt span{color:var(--dark-muted);font-size:15px}
+
+.cta-wrap{padding:96px 0 0}
+.cta{position:relative;overflow:hidden;background:var(--red);color:#fff;border-radius:6px;padding:56px;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.cta::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 30px,rgba(0,0,0,.06) 30px 32px)}
+.cta>*{position:relative}
+.cta h2{font-size:clamp(32px,4vw,50px);font-weight:800;max-width:620px}
+.cta p{color:#ffe1e2;margin-top:10px;max-width:560px}
+.cta .btn-line{border-color:rgba(255,255,255,.8)}
+@media(max-width:600px){.cta{padding:36px 24px}}
+
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:48px}
+@media(max-width:940px){.contact{grid-template-columns:1fr}}
+.row{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.row span{width:100px;flex:none;color:var(--muted);font-size:14px}
+.row div{min-width:0;overflow-wrap:anywhere}
+.map{border-radius:6px;overflow:hidden;border:1px solid var(--line);min-height:360px;background:var(--bg2)}
+.map iframe{width:100%;height:100%;min-height:360px;border:0;display:block;filter:grayscale(.2)}
+
+footer{background:#0b0c0e;color:#8a929c;font-size:14px;padding:38px 0 96px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(min-width:941px){footer{padding-bottom:38px}}
+.fab{display:none;position:fixed;right:16px;bottom:16px;z-index:60;background:var(--red);color:#fff;border-radius:999px;padding:14px 22px;font-weight:700;box-shadow:0 10px 28px -8px rgba(0,0,0,.6)}
+@media(max-width:940px){.fab{display:inline-flex;gap:8px}}
+
+.wip{min-height:70vh;display:grid;place-items:center;text-align:center;padding:80px 24px}
+.wip .ic{display:grid;place-items:center;margin-bottom:12px}
+.wip h1{font-size:clamp(40px,6vw,70px);font-weight:800;margin:6px 0 14px}
+.wip p{color:var(--muted);max-width:520px;margin:0 auto 28px;font-size:17px}
+.wip .ctas{justify-content:center}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="proposal"><strong>Bozza di proposta realizzata da Neoverso per il nuovo sito di Autocarrozzeria 2F</strong> · Non è il sito ufficiale · <a href="https://neoverso.it/?a=autocarrozzeria-2f">Chi siamo</a></div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#"><span class="logo"><img src="https://www.autocarrozzeria2f.it/logo.png" alt="Logo Autocarrozzeria 2F" onerror="this.parentNode.style.display='none'"></span><span class="nm">Autocarrozzeria <em>2F</em><small>Santa Croce Camerina · dal 1961</small></span></a>
+      <nav class="menu" id="menu">
+        <a href="#p-azienda">Azienda</a>
+        <a href="#servizi">Servizi</a>
+        <a href="#p-lavori">Lavori svolti</a>
+        <a href="#contatti">Contatti</a>
+      </nav>
+      <div style="display:flex;align-items:center;gap:8px">
+        <a class="btn btn-r" href="tel:+390932911225">☎ <span class="t">0932 911225</span></a>
+        <button class="burger" aria-label="Apri il menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="home">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="tag">S.P. 85 Santa Croce Camerina – Scoglitti (RG)</div>
+      <h1>Carrozzeria, meccanica ed elettronica <span>per auto di tutte le marche</span></h1>
+      <p>Un'azienda di famiglia, gestita dai fratelli Falcone, che ripara automobili dal 1961. Verniciatura a forno, cristalli, restauro di auto d'epoca, soccorso stradale e auto sostitutiva.</p>
+      <div class="ctas">
+        <a class="btn btn-r" href="tel:+390932911225">☎ Chiama l'officina</a>
+        <a class="btn btn-line" href="mailto:info@autocarrozzeria2f.it?subject=Richiesta%20preventivo">✉ Scrivici</a>
+      </div>
+    </div>
+    <div class="badge">
+      <div class="yr-l">Nel settore dal</div>
+      <div class="yr">1961</div>
+      <ul>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#d8262f" stroke-width="2.5"><path d="M4 12l5 5L20 6"/></svg><span><b>Preventivo gratuito in 15 minuti</b> con software CWS</span></li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#d8262f" stroke-width="2.5"><path d="M4 12l5 5L20 6"/></svg><span><b>Soccorso stradale</b> e auto sostitutiva</span></li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#d8262f" stroke-width="2.5"><path d="M4 12l5 5L20 6"/></svg><span><b>Nuova sede dal 2012</b> sulla S.P. 85</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="servizi">
+  <div class="wrap">
+    <div class="kick">I nostri servizi</div>
+    <h2 class="h2">Tutto quello che serve alla tua auto, in un'unica sede</h2>
+    <p class="lead">Tecniche e attrezzature all'avanguardia e la collaborazione con aziende leader del settore, per auto di tutte le marche.</p>
+    <div class="svc">
+      <div class="card">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d8262f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 3l3 3-9 9H9v-3z"/><path d="M9 15c-3 0-5 2-5 5h5"/></svg></div>
+        <h3>Carrozzeria e verniciatura</h3>
+        <p>Verniciatura a forno con prodotti ecologici a base d'acqua Standox.</p>
+        <ul><li>Colori perlati, micalizzati e special effect</li><li>Auto grandinate riparate senza riverniciatura</li><li>Pezzi originali di primo impianto</li></ul>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d8262f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16c2-7 5-10 9-10s7 3 9 10z"/><path d="M8 16l3-6"/></svg></div>
+        <h3>Cristalli</h3>
+        <p>Interventi su parabrezza e vetri dell'auto.</p>
+        <ul><li>Riparazione parabrezza</li><li>Sostituzione vetri in giornata</li><li>Oscuramento vetri</li></ul>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d8262f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2 8 12.7 4 8.8 9.5 8z"/></svg></div>
+        <h3>Cura dell'auto</h3>
+        <p>Trattamenti per interni, fari e carrozzeria.</p>
+        <ul><li>Rigenerazione pellami, sedili e fanali</li><li>Igienizzazione del condizionatore</li><li>Trattamento nanotecnologia</li></ul>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d8262f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 17h2l2-6h8l3 4h3v2h-2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M14 11V6l4-2"/></svg></div>
+        <h3>Soccorso stradale</h3>
+        <p>Se l'auto si ferma, interveniamo noi. E mentre la ripariamo non resti a piedi.</p>
+        <ul><li>Soccorso stradale</li><li>Auto sostitutiva</li></ul>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d8262f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14l2-5c.5-1.3 1.5-2 3-2h8c1.5 0 2.5.7 3 2l2 5v3H3z"/><circle cx="7.5" cy="17" r="1.8"/><circle cx="16.5" cy="17" r="1.8"/><path d="M3 11h18"/></svg></div>
+        <h3>Auto d'epoca</h3>
+        <p>Restauro di auto d'epoca, con la cura che una storica merita.</p>
+        <ul><li>Restauro auto d'epoca</li></ul>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d8262f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="16.5" r="3.5"/><circle cx="18.5" cy="16.5" r="3.5"/><path d="M5.5 16.5L9 9h5l4.5 7.5M12 9l2-4h3"/></svg></div>
+        <h3>Moto</h3>
+        <p>Carenature e grafica per chi va su due ruote.</p>
+        <ul><li>Carenature in vetroresina o carbonio</li><li>Grafica personalizzata</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap why-grid">
+    <div class="ph-frame">
+      <div class="ph"><img src="https://www.autocarrozzeria2f.it/servizi/foto_1.jpg" alt="Autocarrozzeria 2F, Santa Croce Camerina" loading="lazy" onerror="this.remove()"></div>
+      <div class="cap">Dal 2012 nella nuova sede sulla S.P. 85</div>
+    </div>
+    <div>
+      <div class="kick">Perché 2F</div>
+      <h2 class="h2">Una famiglia di carrozzieri, dal 1961</h2>
+      <p class="lead">Un'azienda di famiglia che punta su un lavoro di qualità a buon prezzo, con attenzione a ogni richiesta del cliente.</p>
+      <div class="points">
+        <div class="pt"><b><i>01</i>Preventivo in 15 minuti</b><span>Preventivi gratuiti, preparati con il software CWS.</span></div>
+        <div class="pt"><b><i>02</i>Vernici ad acqua</b><span>Verniciatura a forno con prodotti ecologici Standox.</span></div>
+        <div class="pt"><b><i>03</i>Ricambi originali</b><span>Sostituzione con pezzi originali di primo impianto.</span></div>
+        <div class="pt"><b><i>04</i>Mai a piedi</b><span>Soccorso stradale e auto sostitutiva durante la riparazione.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap cta-wrap">
+  <div class="cta">
+    <div><h2>Un danno alla carrozzeria? Facciamo subito il preventivo</h2><p>Passa in officina o chiamaci: il preventivo è gratuito e pronto in 15 minuti.</p></div>
+    <div class="ctas"><a class="btn btn-dk" href="tel:+390932911225">☎ 0932 911225</a><a class="btn btn-line" href="mailto:info@autocarrozzeria2f.it?subject=Richiesta%20preventivo">✉ Scrivici</a></div>
+  </div>
+</div>
+
+<section id="contatti">
+  <div class="wrap contact">
+    <div>
+      <div class="kick">Contatti</div>
+      <h2 class="h2" style="margin-bottom:22px">Dove siamo</h2>
+      <div class="row"><span>Indirizzo</span><div>S.P. 85 – Km 0,100<br>97017 Santa Croce Camerina (RG)</div></div>
+      <div class="row"><span>Telefono</span><div><a href="tel:+390932911225"><b>0932 911225</b></a></div></div>
+      <div class="row"><span>Email</span><div><a href="mailto:info@autocarrozzeria2f.it">info@autocarrozzeria2f.it</a></div></div>
+    </div>
+    <div class="map"><iframe title="Mappa Autocarrozzeria 2F" loading="lazy" src="https://www.google.com/maps?q=S.P.+85+Km+0%2C100%2C+97017+Santa+Croce+Camerina+RG&amp;output=embed"></iframe></div>
+  </div>
+</section>
+
+</main>
+
+<main id="wip" class="wip" hidden>
+  <div>
+    <div class="ic"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#d8262f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></svg></div>
+    <div class="kick" id="wip-k">Autocarrozzeria 2F</div>
+    <h1>Pagina in costruzione</h1>
+    <p>Questa sezione sarà disponibile nel nuovo sito completo. Nel frattempo chiamaci per un preventivo.</p>
+    <div class="ctas"><a class="btn btn-line" href="#">← Torna alla home</a><a class="btn btn-r" href="tel:+390932911225">☎ 0932 911225</a></div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>Autocarrozzeria 2F · S.P. 85 Km 0,100, 97017 Santa Croce Camerina (RG) · P.IVA 01731190888</div>
+    <div>Bozza di proposta grafica · non è il sito ufficiale</div>
+  </div>
+</footer>
+
+<a class="fab" href="tel:+390932911225">☎ Chiama</a>
+
+<script>
+(function(){
+  var titles={"p-azienda":"Azienda","p-lavori":"Lavori svolti"};
+  var home=document.getElementById('home'),wip=document.getElementById('wip'),menu=document.getElementById('menu');
+  function route(){var h=location.hash.slice(1);menu.classList.remove('open');
+    if(titles[h]){home.hidden=true;wip.hidden=false;document.getElementById('wip-k').textContent=titles[h];window.scrollTo(0,0);}
+    else{var was=home.hidden;home.hidden=false;wip.hidden=true;var t=h&&document.getElementById(h);if(t){t.scrollIntoView();}else if(was){window.scrollTo(0,0);}}}
+  window.addEventListener('hashchange',route);route();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bozza di proposta · Infissi Finiguerra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f5f0e7;--paper2:#ece5d8;--card:#fffdf9;--ink:#1f2328;--muted:#5f625f;--iron:#23282e;--iron2:#2e343b;--copper:#b0532a;--copper-d:#8e4120;--glow:#e0863f;--alu:#8b97a3;--line:#ddd4c4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:"Source Sans 3",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:16.5px}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Zilla Slab",Georgia,serif;line-height:1.08;letter-spacing:-.01em}
+[hidden]{display:none!important}
+
+.top{position:sticky;top:0;z-index:50}
+.proposal{background:#111;color:#ddd;font-size:13px;text-align:center;padding:9px 16px;line-height:1.45}
+.proposal strong{color:#fff;font-weight:600}
+.proposal a{color:#fff;text-decoration:underline}
+header{position:relative;background:rgba(245,240,231,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.mono{flex:none;width:44px;height:44px;border-radius:50%;background:var(--iron);color:var(--paper);display:grid;place-items:center;font:700 24px/1 "Zilla Slab";box-shadow:inset 0 0 0 3px var(--iron),inset 0 0 0 4px var(--glow)}
+.brand .nm{font:700 22px/1 "Zilla Slab";white-space:nowrap}
+.brand .nm span{display:block;font:600 11px "Source Sans 3";letter-spacing:.22em;text-transform:uppercase;color:var(--copper);margin-bottom:3px}
+.menu{display:flex;gap:26px;font-size:16px;font-weight:600}
+.menu a:hover{color:var(--copper)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15.5px;transition:.2s;white-space:nowrap}
+.btn-c{background:var(--copper);color:#fff}.btn-c:hover{background:var(--copper-d)}
+.btn-i{background:var(--iron);color:#fff}.btn-i:hover{background:#000}
+.btn-o{border:1.5px solid var(--ink);color:var(--ink)}.btn-o:hover{background:var(--ink);color:#fff}
+.btn-w{background:#fff;color:var(--ink)}
+.btn-lw{border:1.5px solid rgba(255,255,255,.7);color:#fff}
+.burger{display:none;background:none;border:0;font-size:26px;cursor:pointer;padding:6px;color:var(--ink)}
+@media(max-width:960px){.menu{display:none}.burger{display:block}.nav .btn{padding:10px 14px;font-size:14px}
+.menu.open{display:flex;position:absolute;top:76px;left:0;right:0;flex-direction:column;gap:0;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:0 14px 24px -14px rgba(0,0,0,.25)}
+.menu.open a{padding:16px 24px;border-top:1px solid var(--line)}}
+@media(max-width:560px){.nav .btn .t{display:none}.brand .nm{font-size:19px}}
+
+/* HERO: testo + mosaico di foto */
+.hero{padding:80px 0 90px;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+@media(max-width:960px){.hero-grid{grid-template-columns:1fr;gap:44px}.hero{padding:56px 0 72px}}
+.since{display:inline-flex;align-items:center;gap:12px;font-weight:600;color:var(--copper);letter-spacing:.16em;text-transform:uppercase;font-size:13px;margin-bottom:20px}
+.since::before{content:"";width:36px;height:2px;background:var(--copper)}
+.hero h1{font-size:clamp(40px,5.4vw,66px);font-weight:700}
+.hero h1 em{font-style:italic;color:var(--copper);font-weight:600}
+.hero p{font-size:19px;color:var(--muted);max-width:540px;margin:22px 0 32px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.mosaic{display:grid;grid-template-columns:1.2fr 1fr;grid-template-rows:1fr 1fr;gap:12px;height:440px}
+@media(max-width:600px){.mosaic{height:320px;gap:8px}}
+.mosaic div{border-radius:14px;overflow:hidden;background:linear-gradient(145deg,var(--iron2),var(--iron))}
+.mosaic div:first-child{grid-row:span 2}
+.mosaic img,.gal img{width:100%;height:100%;object-fit:cover;filter:contrast(1.05) saturate(1.05)}
+
+section{padding:96px 0;scroll-margin-top:120px}
+.kick{color:var(--copper);font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:10px}
+.h2{font-size:clamp(32px,4vw,48px);font-weight:700;max-width:680px}
+.lead{color:var(--muted);font-size:18px;max-width:600px;margin-top:14px}
+
+#prodotti{background:var(--paper2)}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px}
+@media(max-width:960px){.svc{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.svc{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 22px 40px -26px rgba(31,35,40,.45)}
+.card .ic{width:52px;height:52px;border-radius:50%;background:#f3e2d7;display:grid;place-items:center;margin-bottom:18px}
+.card h3{font-size:25px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:15.5px}
+.card ul{list-style:none;margin-top:14px;font-size:15px}
+.card li{padding:6px 0;border-top:1px dashed var(--line)}
+.card li::before{content:"› ";color:var(--copper);font-weight:700}
+
+.forge{background:radial-gradient(700px 380px at 12% 110%,rgba(224,134,63,.28),transparent 60%),var(--iron);color:#fff}
+.forge .lead{color:#bfc4c9}
+.forge .kick{color:var(--glow)}
+.forge-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+@media(max-width:960px){.forge-grid{grid-template-columns:1fr;gap:40px}}
+.yr{font:700 clamp(96px,14vw,170px)/.85 "Zilla Slab";color:transparent;-webkit-text-stroke:2px var(--glow);margin-bottom:18px}
+.points{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:600px){.points{grid-template-columns:1fr}}
+.pt{background:var(--iron2);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:22px}
+.pt b{display:block;font:700 21px/1.2 "Zilla Slab";margin-bottom:6px}
+.pt span{color:#bfc4c9;font-size:15.5px}
+.brands{margin-top:56px;padding-top:34px;border-top:1px solid rgba(255,255,255,.12)}
+.brands h3{font-size:22px;margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:7px 15px;font-size:14.5px;color:#e4e6e8}
+.chips span small{color:var(--alu);font-size:13px}
+
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:44px}
+@media(max-width:860px){.gal{grid-template-columns:1fr 1fr}}
+.gal div{aspect-ratio:1/1;border-radius:12px;overflow:hidden;background:linear-gradient(145deg,#d8cfbf,#c4b9a6)}
+.gal-note{margin-top:18px;color:var(--muted);font-size:15px}
+.gal-note a{color:var(--copper);font-weight:600;text-decoration:underline}
+
+.cta{background:linear-gradient(120deg,var(--copper),var(--copper-d));color:#fff;border-radius:22px;padding:56px;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.cta h2{font-size:clamp(28px,3.6vw,42px);max-width:600px}
+.cta p{color:#f6dccd;margin-top:10px;max-width:560px}
+@media(max-width:600px){.cta{padding:36px 24px}}
+
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:48px}
+@media(max-width:960px){.contact{grid-template-columns:1fr}}
+.row{display:flex;gap:16px;padding:15px 0;border-bottom:1px solid var(--line)}
+.row span{width:110px;flex:none;color:var(--muted);font-size:14.5px}
+.row div{min-width:0;overflow-wrap:anywhere}
+.map{border-radius:18px;overflow:hidden;border:1px solid var(--line);min-height:380px;background:var(--paper2)}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+
+footer{background:var(--iron);color:#a9aeb3;font-size:14px;padding:38px 0 96px;margin-top:96px}
+@media(min-width:961px){footer{padding-bottom:38px}}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.fab{display:none;position:fixed;right:16px;bottom:16px;z-index:60;background:var(--copper);color:#fff;border-radius:999px;padding:14px 22px;font-weight:700;box-shadow:0 10px 28px -8px rgba(0,0,0,.45)}
+@media(max-width:960px){.fab{display:inline-flex;gap:8px}}
+
+.wip{min-height:70vh;display:grid;place-items:center;text-align:center;padding:80px 24px}
+.wip .ic{display:grid;place-items:center;margin-bottom:10px}
+.wip h1{font-size:clamp(38px,5.4vw,62px);margin:6px 0 14px}
+.wip p{color:var(--muted);max-width:520px;margin:0 auto 28px;font-size:17px}
+.wip .ctas{justify-content:center}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="proposal"><strong>Bozza di proposta realizzata da Neoverso per il nuovo sito di Infissi Finiguerra</strong> · Non è il sito ufficiale · <a href="https://neoverso.it/?a=finiguerra-infissi">Chi siamo</a></div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#"><span class="mono">F</span><span class="nm"><span>Infissi · Ferro battuto</span>Finiguerra</span></a>
+      <nav class="menu" id="menu">
+        <a href="#p-azienda">Azienda</a>
+        <a href="#prodotti">Prodotti</a>
+        <a href="#p-ferro">Ferro battuto</a>
+        <a href="#lavori">Lavori</a>
+        <a href="#contatti">Contatti</a>
+      </nav>
+      <div style="display:flex;align-items:center;gap:8px">
+        <a class="btn btn-c" href="tel:+390833621437">☎ <span class="t">0833 621437</span></a>
+        <button class="burger" aria-label="Apri il menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="home">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="since">Taurisano (LE) · dal 1977</div>
+      <h1>Infissi in alluminio e ferro battuto, <em>fatti nella nostra officina</em></h1>
+      <p>Porte, finestre, persiane, cancelli, ringhiere e portoni industriali. Un'azienda artigiana che lavora da quasi cinquant'anni per privati ed enti pubblici.</p>
+      <div class="ctas">
+        <a class="btn btn-c" href="tel:+390833621437">☎ Chiamaci</a>
+        <a class="btn btn-o" href="mailto:info@infissifiniguerra.it?subject=Richiesta%20informazioni">✉ Scrivici</a>
+      </div>
+    </div>
+    <div class="mosaic">
+      <div><img src="https://www.infissifiniguerra.it/img/azienda.jpg" alt="Il capannone Finiguerra a Taurisano" loading="eager" onerror="this.remove()"></div>
+      <div><img src="https://www.infissifiniguerra.it/img/infissi_alluminio/infissi7.jpg" alt="Infisso in alluminio color legno" loading="eager" onerror="this.remove()"></div>
+      <div><img src="https://www.infissifiniguerra.it/img/infissi_alluminio/infissi18.jpg" alt="Infissi in alluminio installati" loading="eager" onerror="this.remove()"></div>
+    </div>
+  </div>
+</section>
+
+<section id="prodotti">
+  <div class="wrap">
+    <div class="kick">Cosa realizziamo</div>
+    <h2 class="h2">Dalla finestra di casa al portone del capannone</h2>
+    <p class="lead">Produciamo internamente, con macchinari propri, materiali di qualità e accessori di marche selezionate.</p>
+    <div class="svc">
+      <div class="card">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b0532a" stroke-width="2" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M12 3v18M4 12h16"/></svg></div>
+        <h3>Infissi in alluminio</h3>
+        <p>Profili DOMAL, nelle finiture bianco e color legno.</p>
+        <ul><li>Porte e finestre</li><li>Persiane e zanzariere</li><li>Serie DOMAL TOP TB 65, ad alta tenuta termica</li><li>Serie DOMAL STOPPER PG</li></ul>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b0532a" stroke-width="2" stroke-linecap="round"><path d="M4 21V9M9 21V9M15 21V9M20 21V9M2 9h20"/><path d="M6.5 9c0-3 2.5-5 5.5-5s5.5 2 5.5 5"/></svg></div>
+        <h3>Ferro battuto</h3>
+        <p>Lavorazione artigianale a caldo, sull'incudine.</p>
+        <ul><li>Cancelli e ringhiere</li><li>Letti, tavoli e sedie</li><li>Gazebo e lampadari</li><li>Appendiabiti e accessori</li></ul>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b0532a" stroke-width="2" stroke-linejoin="round"><path d="M2 21V8l10-5 10 5v13"/><path d="M6 21V11h12v10M6 14h12M6 17h12"/></svg></div>
+        <h3>Portoni industriali</h3>
+        <p>Seguiamo il lavoro dall'inizio alla fine.</p>
+        <ul><li>Progettazione</li><li>Produzione</li><li>Installazione</li></ul>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b0532a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V10h16v11M2 10h20M8 3h8v7H8z"/><path d="M12 19c-2 0-3-1.3-3-2.8 0-1.7 2-2.7 3-4.2 1 1.5 3 2.5 3 4.2 0 1.5-1 2.8-3 2.8z"/></svg></div>
+        <h3>Termocamini artigianali</h3>
+        <p>Camini realizzati artigianalmente, pensati per l'efficientamento energetico.</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b0532a" stroke-width="2" stroke-linejoin="round"><path d="M3 17l6-6h12M3 17h6l6-6M3 7h18"/></svg></div>
+        <h3>Lavorazione lamiera</h3>
+        <p>Lavorazioni per conto di altre imprese.</p>
+        <ul><li>Pressopiegatura</li><li>Cesoiatura</li><li>Calandratura</li></ul>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b0532a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="3"/><path d="M12 10v11M8 21h8M5 14c2-1 4-1 7 0s5 1 7 0"/></svg></div>
+        <h3>Arredo e accessori</h3>
+        <p>Accessori realizzati artigianalmente e arredo per la casa e gli spazi urbani.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="forge">
+  <div class="wrap forge-grid">
+    <div>
+      <div class="kick">Perché Finiguerra</div>
+      <div class="yr">1977</div>
+      <h2 class="h2">Un'azienda artigiana, da quasi cinquant'anni</h2>
+      <p class="lead">Iscritta all'albo delle imprese artigiane dal 21 aprile 1977, con sede operativa nella zona industriale PIP di Taurisano.</p>
+    </div>
+    <div>
+      <div class="points">
+        <div class="pt"><b>Produzione interna</b><span>Lavoriamo nel nostro capannone, con macchinari propri.</span></div>
+        <div class="pt"><b>Privati ed enti pubblici</b><span>Lavoriamo su commesse di privati e di enti pubblici.</span></div>
+        <div class="pt"><b>Lavorazione a caldo</b><span>Il ferro battuto è lavorato artigianalmente a caldo, sull'incudine.</span></div>
+        <div class="pt"><b>Energia dal sole</b><span>Dal 2012 un impianto fotovoltaico da 20 kW sul tetto del capannone.</span></div>
+      </div>
+      <div class="brands">
+        <h3>I marchi che utilizziamo</h3>
+        <div class="chips">
+          <span>DOMAL</span><span>CISA</span><span>KIKAU</span><span>SAVIO</span><span>Pininfarina <small>porte blindate</small></span><span>Dierre <small>sicurezza porte</small></span><span>Scrigno <small>porte scorrevoli</small></span><span>Genius <small>automatismi cancelli</small></span><span>Euro-Fer <small>ferro battuto</small></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="lavori">
+  <div class="wrap">
+    <div class="kick">Lavori</div>
+    <h2 class="h2">Alcuni infissi realizzati</h2>
+    <div class="gal">
+      <div><img src="https://www.infissifiniguerra.it/img/infissi_alluminio/infissi1.jpg" alt="Infisso in alluminio bianco" loading="lazy" onerror="this.remove()"></div>
+      <div><img src="https://www.infissifiniguerra.it/img/infissi_alluminio/infissi9.jpg" alt="Infisso in alluminio color legno" loading="lazy" onerror="this.remove()"></div>
+      <div><img src="https://www.infissifiniguerra.it/img/infissi_alluminio/infissi19.jpg" alt="Lavoro realizzato da Finiguerra" loading="lazy" onerror="this.remove()"></div>
+      <div><img src="https://www.infissifiniguerra.it/img/infissi_alluminio/infissi20.jpg" alt="Lavoro realizzato da Finiguerra" loading="lazy" onerror="this.remove()"></div>
+      <div><img src="https://www.infissifiniguerra.it/img/infissi_alluminio/infissi12.jpg" alt="Infisso in alluminio color legno" loading="lazy" onerror="this.remove()"></div>
+      <div><img src="https://www.infissifiniguerra.it/img/infissi_alluminio/infissi21.jpg" alt="Lavoro realizzato da Finiguerra" loading="lazy" onerror="this.remove()"></div>
+      <div><img src="https://www.infissifiniguerra.it/img/foto/g/01.jpg" alt="Lavoro realizzato da Finiguerra" loading="lazy" onerror="this.remove()"></div>
+      <div><img src="https://www.infissifiniguerra.it/img/foto/g/02.jpg" alt="Lavoro realizzato da Finiguerra" loading="lazy" onerror="this.remove()"></div>
+    </div>
+    <p class="gal-note">Ferro battuto, portoni e termocamini avranno le loro gallerie nel sito completo: <a href="#p-ferro">vedi la sezione Ferro battuto</a>.</p>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="cta">
+    <div><h2>Devi cambiare gli infissi o fare un cancello su misura?</h2><p>Chiamaci in ufficio o sul cellulare, oppure scrivici: ti rispondiamo noi.</p></div>
+    <div class="ctas"><a class="btn btn-w" href="tel:+390833621437">☎ 0833 621437</a><a class="btn btn-lw" href="tel:+393358022595">335 802 2595</a></div>
+  </div>
+</div>
+
+<section id="contatti">
+  <div class="wrap contact">
+    <div>
+      <div class="kick">Contatti</div>
+      <h2 class="h2" style="margin-bottom:22px">Dove siamo</h2>
+      <div class="row"><span>Sede operativa</span><div>Zona industriale PIP, S.S. Miggiano–Taurisano<br>73056 Taurisano (LE)</div></div>
+      <div class="row"><span>Sede amministrativa</span><div>Via E. Fermi, 17<br>73056 Taurisano (LE)</div></div>
+      <div class="row"><span>Telefono</span><div><a href="tel:+390833621437"><b>0833 621437</b></a></div></div>
+      <div class="row"><span>Cellulare</span><div><a href="tel:+393358022595"><b>335 802 2595</b></a></div></div>
+      <div class="row"><span>Email</span><div><a href="mailto:info@infissifiniguerra.it">info@infissifiniguerra.it</a></div></div>
+    </div>
+    <div class="map"><iframe title="Mappa Finiguerra" loading="lazy" src="https://www.google.com/maps?q=Via+E.+Fermi+17%2C+73056+Taurisano+LE&amp;output=embed"></iframe></div>
+  </div>
+</section>
+
+</main>
+
+<main id="wip" class="wip" hidden>
+  <div>
+    <div class="ic"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#b0532a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h11l3-3h4v4l-3 2H3z"/><path d="M8 13v4M5 21h9l-2-4h-3z"/></svg></div>
+    <div class="kick" id="wip-k">Finiguerra</div>
+    <h1>Pagina in costruzione</h1>
+    <p>Questa sezione sarà disponibile nel nuovo sito completo. Nel frattempo chiamaci o scrivici per informazioni.</p>
+    <div class="ctas"><a class="btn btn-i" href="#">← Torna alla home</a><a class="btn btn-c" href="tel:+390833621437">☎ 0833 621437</a></div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>Ditta Finiguerra Quintino · Via E. Fermi 17, 73056 Taurisano (LE)<br>Albo imprese artigiane n. 37374</div>
+    <div>Bozza di proposta grafica · non è il sito ufficiale</div>
+  </div>
+</footer>
+
+<a class="fab" href="tel:+390833621437">☎ Chiama</a>
+
+<script>
+(function(){
+  var titles={"p-azienda":"Azienda","p-ferro":"Ferro battuto"};
+  var home=document.getElementById('home'),wip=document.getElementById('wip'),menu=document.getElementById('menu');
+  function route(){var h=location.hash.slice(1);menu.classList.remove('open');
+    if(titles[h]){home.hidden=true;wip.hidden=false;document.getElementById('wip-k').textContent=titles[h];window.scrollTo(0,0);}
+    else{var was=home.hidden;home.hidden=false;wip.hidden=true;var t=h&&document.getElementById(h);if(t){t.scrollIntoView();}else if(was){window.scrollTo(0,0);}}}
+  window.addEventListener('hashchange',route);route();
+})();
+</script>
+</body>
+</html>

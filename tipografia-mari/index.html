@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bozza di proposta · Tipografia Luigi Mari</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,600;0,6..96,800;1,6..96,600&family=Libre+Franklin:wght@400;500;600;700&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1c1a17;--muted:#655f55;--paper:#f6f0e4;--sheet:#fffdf8;--red:#c4302b;--red-d:#a32420;--cyan:#1b9fd3;--mag:#d4327a;--yel:#f1c232;--line:#e3d9c6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Libre Franklin",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Bodoni Moda",Georgia,serif;line-height:1.08;letter-spacing:-.01em}
+[hidden]{display:none!important}
+.mono{font-family:"Courier Prime",monospace}
+.proposal{background:#111;color:#eee;font-size:13px;text-align:center;padding:9px 16px}
+.proposal b{color:#fff}
+.proposal a{color:#fff;text-decoration:underline}
+
+header{position:sticky;top:0;z-index:50;background:rgba(246,240,228,.95);backdrop-filter:blur(8px);border-bottom:2px solid var(--ink)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.brand{display:flex;flex-direction:column;line-height:1.05}
+.brand b{font:italic 600 24px "Bodoni Moda",serif}
+.brand b span{color:var(--red)}
+.brand small{font:400 12px "Courier Prime",monospace;color:var(--muted);letter-spacing:.06em;margin-top:4px}
+.menu{display:flex;gap:26px;font-size:15px;font-weight:500}
+.menu a:hover{color:var(--red)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:4px;font-weight:600;font-size:15px;transition:.2s;white-space:nowrap;border:2px solid transparent}
+.btn-r{background:var(--red);color:#fff}.btn-r:hover{background:var(--red-d)}
+.btn-k{background:var(--ink);color:#fff}.btn-k:hover{background:#000}
+.btn-o{border-color:var(--ink);color:var(--ink)}.btn-o:hover{background:var(--ink);color:#fff}
+.btn-w{background:#fff;color:var(--ink)}
+.btn-lw{border-color:rgba(255,255,255,.7);color:#fff}
+.burger{display:none;background:none;border:0;font-size:26px;cursor:pointer;padding:6px;color:var(--ink)}
+@media(max-width:940px){.menu{display:none}.burger{display:block}.nav .btn{padding:10px 14px;font-size:14px}
+.menu.open{display:flex;position:absolute;top:76px;left:0;right:0;flex-direction:column;gap:0;background:var(--paper);border-bottom:2px solid var(--ink)}
+.menu.open a{padding:16px 24px;border-top:1px solid var(--line)}}
+@media(max-width:540px){.brand b{font-size:20px}.brand small{font-size:10.5px}.nav .btn .t{display:none}}
+
+/* hero: manifesto tipografico */
+.hero{padding:84px 0 90px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center}
+@media(max-width:940px){.hero-grid{grid-template-columns:1fr;gap:48px}}
+.stamp{display:inline-block;font:700 13px "Courier Prime",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--red);border:2px solid var(--red);padding:6px 12px;transform:rotate(-2deg);margin-bottom:26px}
+.hero h1{font-size:clamp(40px,6vw,76px);font-weight:800}
+.hero h1 em{font-style:italic;font-weight:600;color:var(--red)}
+.hero p{font-size:19px;max-width:560px;margin:22px 0 32px;color:#3d3832}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:flex;gap:0;margin-top:48px;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);flex-wrap:wrap}
+.facts div{flex:1;min-width:140px;padding:16px 18px 14px 0}
+.facts div+div{padding-left:18px;border-left:1px solid var(--line)}
+.facts b{display:block;font:800 26px "Bodoni Moda",serif;line-height:1.1}
+.facts span{font-size:13.5px;color:var(--muted)}
+@media(max-width:540px){.facts div{min-width:100%;padding:12px 0}.facts div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
+
+.proof{position:relative;background:var(--sheet);border:1px solid var(--line);box-shadow:0 30px 60px -30px rgba(60,40,10,.45);padding:44px 38px 34px;transform:rotate(1.6deg);max-width:460px;justify-self:center;width:100%}
+.proof::before{content:"";position:absolute;inset:14px;border:1px dashed #d8ccb4;pointer-events:none}
+.reg{position:absolute;width:26px;height:26px}
+.reg::before,.reg::after{content:"";position:absolute;background:var(--ink)}
+.reg::before{left:50%;top:0;bottom:0;width:1px}
+.reg::after{top:50%;left:0;right:0;height:1px}
+.reg i{position:absolute;inset:6px;border:1px solid var(--ink);border-radius:50%}
+.reg.tl{top:-13px;left:-13px}.reg.tr{top:-13px;right:-13px}.reg.bl{bottom:-13px;left:-13px}.reg.br{bottom:-13px;right:-13px}
+.proof .big{font:italic 800 150px/0.85 "Bodoni Moda",serif;color:var(--ink);position:relative}
+.proof .big span{position:absolute;left:6px;top:4px;color:var(--mag);mix-blend-mode:multiply;opacity:.75;z-index:-0}
+.proof .big b{position:relative;font-weight:800}
+.proof .who{font:italic 600 26px "Bodoni Moda",serif;margin-top:14px}
+.proof .who span{color:var(--red)}
+.proof .mono{font-size:13px;color:var(--muted);margin-top:6px;letter-spacing:.04em}
+.bar{display:flex;margin-top:26px;height:22px;border:1px solid var(--ink)}
+.bar i{flex:1}
+.bar i:nth-child(1){background:var(--cyan)}.bar i:nth-child(2){background:var(--mag)}.bar i:nth-child(3){background:var(--yel)}.bar i:nth-child(4){background:var(--ink)}
+.bar i:nth-child(5){background:#7fc6e6}.bar i:nth-child(6){background:#eb93b9}.bar i:nth-child(7){background:#f8e094}.bar i:nth-child(8){background:#8a857c}
+@media(max-width:540px){.stamp{font-size:11px;letter-spacing:.08em;padding:5px 9px}.proof{padding:34px 24px 26px;width:calc(100% - 20px)}.proof .big{font-size:112px}.proof .who{font-size:22px}}
+
+section{padding:92px 0}
+.kick{font:700 13px "Courier Prime",monospace;color:var(--red);letter-spacing:.16em;text-transform:uppercase;margin-bottom:12px}
+.h2{font-size:clamp(32px,4vw,50px);font-weight:800;max-width:700px}
+.h2 em{font-style:italic;font-weight:600;color:var(--red)}
+.lead{color:var(--muted);font-size:17px;max-width:600px;margin-top:14px}
+
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:48px;border-top:2px solid var(--ink);border-left:1px solid var(--line)}
+@media(max-width:1020px){.svc{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.svc{grid-template-columns:1fr}}
+.card{background:var(--sheet);border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:28px 24px 26px;transition:.2s;display:flex;flex-direction:column}
+.card:hover{background:#fff;box-shadow:inset 0 -4px 0 var(--red)}
+.card .n{font:400 13px "Courier Prime",monospace;color:var(--muted)}
+.card svg{width:40px;height:40px;margin:14px 0 14px;color:var(--red)}
+.card h3{font-size:23px;font-weight:800;margin-bottom:8px}
+.card p{color:var(--muted);font-size:15px}
+.card ul{list-style:none;margin-top:14px;font-size:14px;display:flex;flex-wrap:wrap;gap:6px}
+.card li{border:1px solid var(--line);padding:3px 9px;border-radius:3px;background:var(--paper)}
+
+.digi{background:var(--ink);color:#f3ece0;position:relative;overflow:hidden}
+.digi::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1.2px,transparent 1.3px);background-size:14px 14px}
+.digi .wrap{position:relative}
+.digi-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center}
+@media(max-width:940px){.digi-grid{grid-template-columns:1fr;gap:36px}}
+.digi .kick{color:var(--yel)}
+.digi .lead{color:#c9c0b1}
+.digi .h2 em{color:var(--yel)}
+.counter{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.counter div{border:1px solid rgba(255,255,255,.18);padding:24px 22px}
+.counter b{display:block;font:800 60px/1 "Bodoni Moda",serif}
+.counter div:nth-child(1) b{color:var(--cyan)}
+.counter div:nth-child(2) b{color:var(--mag)}
+.counter span{display:block;font-size:14px;color:#c9c0b1;margin-top:10px}
+.counter .wide{grid-column:1/-1}
+.counter .wide b{font-size:28px;color:var(--yel)}
+@media(max-width:420px){.counter b{font-size:46px}}
+
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+@media(max-width:940px){.why-grid{grid-template-columns:1fr;gap:40px}}
+.case{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;background:#6b4a2b;padding:10px;border-radius:4px;box-shadow:inset 0 0 0 3px #4f351d,0 24px 40px -24px rgba(60,40,10,.6)}
+.case span{aspect-ratio:1;background:#8a6340;box-shadow:inset 0 2px 4px rgba(0,0,0,.35);display:grid;place-items:center;font:800 clamp(18px,3vw,30px) "Bodoni Moda",serif;color:#f6ead2}
+.case span.r{color:#ffd0bd}
+.case span.e{color:transparent}
+.points{margin-top:26px;display:grid;gap:0}
+.pt{display:flex;gap:18px;padding:18px 0;border-top:1px solid var(--line)}
+.pt .ic{flex:none;font:italic 800 34px/1 "Bodoni Moda",serif;color:var(--red);width:44px}
+.pt b{display:block;font-size:17px}
+.pt span{color:var(--muted);font-size:15px}
+
+.cta{background:var(--red);color:#fff;padding:56px;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;position:relative}
+.cta::after{content:"";position:absolute;left:14px;right:14px;top:14px;bottom:14px;border:1px solid rgba(255,255,255,.35);pointer-events:none}
+.cta h2{font-size:clamp(28px,3.4vw,42px);font-weight:800;max-width:600px}
+.cta p{color:#ffe2dc;margin-top:10px;max-width:540px}
+.cta .ctas{position:relative;z-index:1}
+@media(max-width:540px){.cta{padding:40px 26px}}
+
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:48px}
+@media(max-width:940px){.contact{grid-template-columns:1fr}}
+.row{display:flex;gap:16px;padding:15px 0;border-bottom:1px solid var(--line)}
+.row span{width:96px;flex:none;color:var(--muted);font:400 14px "Courier Prime",monospace;padding-top:2px}
+.row a{border-bottom:1px solid var(--line)}
+.row a:hover{color:var(--red)}
+.map{border:2px solid var(--ink);min-height:380px;background:#e9e1d1}
+.map iframe{width:100%;height:100%;min-height:376px;border:0;display:block;filter:sepia(.15)}
+
+footer{background:var(--ink);color:#b4ab9c;font-size:14px;padding:38px 0;margin-top:92px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{color:#f3ece0;font-family:"Bodoni Moda",serif;font-style:italic;font-weight:600;font-size:17px}
+.fab{display:none;position:fixed;right:16px;bottom:16px;z-index:60;background:var(--red);color:#fff;border-radius:999px;padding:14px 20px;font-weight:700;box-shadow:0 10px 28px -8px rgba(0,0,0,.45)}
+@media(max-width:940px){.fab{display:inline-flex}}
+
+.wip{min-height:70vh;display:grid;place-items:center;text-align:center;padding:80px 24px}
+.wip .ic{font:italic 800 90px/1 "Bodoni Moda",serif;color:var(--red);margin-bottom:8px}
+.wip h1{font-size:clamp(36px,5vw,60px);font-weight:800;margin:6px 0 14px}
+.wip p{color:var(--muted);max-width:520px;margin:0 auto 28px;font-size:17px}
+.wip .ctas{justify-content:center}
+</style>
+</head>
+<body>
+
+<div class="proposal">Bozza di proposta realizzata da Neoverso per il nuovo sito di Tipografia Luigi Mari · Non è il sito ufficiale · <a href="https://neoverso.it/?a=tipografia-mari">Chi siamo</a></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#"><b>Tipografia <span>Luigi Mari</span></b><small>BOTTEGA ARTIGIANA · DAL 1965</small></a>
+    <nav class="menu" id="menu">
+      <a href="#p-chi-siamo">Chi siamo</a>
+      <a href="#p-prodotti">Prodotti</a>
+      <a href="#p-timbri">Timbri e targhe</a>
+      <a href="#p-digitale">Stampa digitale</a>
+      <a href="#p-contatti">Contatti</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:8px">
+      <a class="btn btn-r" href="tel:+390818810771">☎ <span class="t">081 881 0771</span></a>
+      <button class="burger" aria-label="Apri il menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="home">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="stamp">Da mezzo secolo a Torre del Greco</div>
+      <h1>La tipografia artigiana <em>dalle mille soluzioni</em> economiche</h1>
+      <p>Biglietti da visita, stampati per l'ufficio, timbri, targhe, partecipazioni, serigrafia e gadget. Tutto di propria lavorazione, nella nostra bottega di Via Purgatorio.</p>
+      <div class="ctas">
+        <a class="btn btn-r" href="tel:+390818810771">☎ Chiama la bottega</a>
+        <a class="btn btn-o" href="mailto:info@tipografiamari.it?subject=Richiesta%20informazioni">✉ Scrivici</a>
+      </div>
+      <div class="facts">
+        <div><b>dal 1965</b><span>bottega artigiana</span></div>
+        <div><b>in giornata</b><span>la consegna</span></div>
+        <div><b>tutto</b><span>di propria lavorazione</span></div>
+      </div>
+    </div>
+    <div class="proof" aria-hidden="true">
+      <i class="reg tl"><i></i></i><i class="reg tr"><i></i></i><i class="reg bl"><i></i></i><i class="reg br"><i></i></i>
+      <div class="big"><span>M</span><b>M</b></div>
+      <div class="who">Bottega artigiana <span>M@ri</span></div>
+      <div class="mono">VIA PURGATORIO 71 · TORRE DEL GRECO</div>
+      <div class="bar"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+  </div>
+</section>
+
+<section id="prodotti" style="padding-top:40px">
+  <div class="wrap">
+    <div class="kick">Cosa stampiamo</div>
+    <h2 class="h2">Dal biglietto da visita alla targa <em>per la porta</em></h2>
+    <p class="lead">Stampati per privati e per il lavoro, timbri, targhe e oggetti personalizzati: chiedi in bottega e troviamo la soluzione più adatta.</p>
+    <div class="svc">
+      <div class="card"><span class="n">01</span>
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="10" width="32" height="20" rx="2"/><path d="M9 17h12M9 22h8"/><circle cx="29" cy="20" r="3"/></svg>
+        <h3>Biglietti e cartoncini</h3><p>Biglietti da visita privati o pubblicitari e cartoncini per ogni occasione.</p>
+        <ul><li>Biglietti da visita</li><li>Tessere</li><li>Inviti</li><li>Cartoline</li><li>Biglietti augurali</li></ul></div>
+      <div class="card"><span class="n">02</span>
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 4h14l6 6v26H10z"/><path d="M24 4v6h6M14 18h12M14 23h12M14 28h8"/></svg>
+        <h3>Stampati per ufficio</h3><p>Tutto quello che serve in ufficio, personalizzato con i tuoi dati.</p>
+        <ul><li>Carta da lettera</li><li>Moduli</li><li>Fatture e ricevute</li><li>Registri</li><li>Buste ed etichette</li></ul></div>
+      <div class="card"><span class="n">03</span>
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 4h10v12H15z"/><path d="M12 16h16l3 8H9z"/><path d="M7 28h26v5H7z"/></svg>
+        <h3>Timbri e numeratori</h3><p>Timbri in gomma, automatici e in metallo, con inchiostri e cuscinetti.</p>
+        <ul><li>Timbri automatici Trodat</li><li>Datari</li><li>Numeratori</li><li>Timbri in bronzo e metallo</li></ul></div>
+      <div class="card"><span class="n">04</span>
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="30" height="18" rx="2"/><circle cx="9" cy="15" r="1"/><circle cx="31" cy="15" r="1"/><circle cx="9" cy="25" r="1"/><circle cx="31" cy="25" r="1"/><path d="M14 20h12"/></svg>
+        <h3>Targhe e targhette</h3><p>Per porte e da petto, serigrafate o fuse.</p>
+        <ul><li>Plexiglas</li><li>Ottone</li><li>Alluminio</li><li>Bottoni da petto</li></ul></div>
+      <div class="card"><span class="n">05</span>
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 16l20-8v24L6 24z"/><path d="M26 14h4a4 4 0 010 8h-4M10 24l3 9h5l-2-8"/></svg>
+        <h3>Pubblicità e gadget</h3><p>Stampati promozionali e oggetti personalizzati con il tuo nome o il tuo marchio.</p>
+        <ul><li>Volantini e manifesti</li><li>Locandine</li><li>Calendari e agende</li><li>Penne e tazze</li><li>Cappellini</li></ul></div>
+      <div class="card"><span class="n">06</span>
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 8h24v24H8z"/><path d="M8 8l24 24M14 32l18-18"/></svg>
+        <h3>Serigrafia</h3><p>Stampa su oggetti in serigrafia, adesivi e scritte per auto a intaglio.</p>
+        <ul><li>Vetro</li><li>Legno</li><li>Metallo</li><li>Plastica</li><li>Magliette e cuscini</li></ul></div>
+      <div class="card"><span class="n">07</span>
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 34s-13-7.5-13-17a7 7 0 0113-3.6A7 7 0 0133 17c0 9.5-13 17-13 17z"/></svg>
+        <h3>Ricordi e partecipazioni</h3><p>Per matrimoni, comunioni e nascite.</p>
+        <ul><li>Partecipazioni di nozze</li><li>Pagelline</li><li>Ricordini</li><li>Scatole per bomboniere</li></ul></div>
+      <div class="card"><span class="n">08</span>
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6h20a4 4 0 014 4v24H12a4 4 0 01-4-4z"/><path d="M8 30a4 4 0 014-4h20M14 12h12"/></svg>
+        <h3>Rilegature e finiture</h3><p>Legatoria, stampa a caldo oro e argento e stampa a rilievo.</p>
+        <ul><li>Tesi di laurea</li><li>Plastificazioni</li><li>Custodie in PVC</li><li>Stampa a caldo</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="digi">
+  <div class="wrap digi-grid">
+    <div>
+      <div class="kick">Stampa digitale</div>
+      <h2 class="h2">Poche copie, <em>a colori</em></h2>
+      <p class="lead">Accanto alla stampa offset abbiamo la stampa digitale a colori: è la scelta giusta per le basse tirature, come i bigliettini personalizzati per le bomboniere.</p>
+      <div class="ctas" style="margin-top:28px"><a class="btn btn-w" href="mailto:info@tipografiamari.it?subject=Stampa%20digitale">✉ Chiedi informazioni</a></div>
+    </div>
+    <div class="counter">
+      <div><b>30</b><span>copie al minuto in stampa digitale a colori</span></div>
+      <div><b>50·100</b><span>bigliettini per bomboniere personalizzati</span></div>
+      <div class="wide"><b>Offset, digitale e color copy</b><span>scegliamo la tecnica più adatta al lavoro e alla quantità</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap why-grid">
+    <div class="case" aria-hidden="true">
+      <span>T</span><span>I</span><span>P</span><span>O</span><span class="e">·</span><span class="e">·</span>
+      <span class="e">·</span><span class="r">M</span><span class="r">@</span><span class="r">R</span><span class="r">I</span><span class="e">·</span>
+      <span>1</span><span>9</span><span>6</span><span>5</span><span class="e">·</span><span>&amp;</span>
+    </div>
+    <div>
+      <div class="kick">Perché da noi</div>
+      <h2 class="h2">Una bottega vera, <em>dal 1965</em></h2>
+      <div class="points">
+        <div class="pt"><span class="ic">i</span><div><b>Tutto di propria lavorazione</b><span>Stampiamo, timbriamo, rileghiamo e rifiniamo in bottega.</span></div></div>
+        <div class="pt"><span class="ic">ii</span><div><b>Mille soluzioni economiche</b><span>Prezzi contenuti e una soluzione economica per ogni esigenza.</span></div></div>
+        <div class="pt"><span class="ic">iii</span><div><b>Consegna in giornata</b><span>Quando un lavoro serve in fretta, chiedici della consegna in giornata.</span></div></div>
+        <div class="pt"><span class="ic">iv</span><div><b>Da mezzo secolo a Torre del Greco</b><span>Una bottega artigiana con tante tecniche di stampa sotto lo stesso tetto.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="cta">
+    <div><h2>Ti serve un timbro, un biglietto o una partecipazione?</h2><p>Chiamaci o scrivici: ti spieghiamo come possiamo realizzarlo.</p></div>
+    <div class="ctas"><a class="btn btn-w" href="tel:+390818810771">☎ 081 881 0771</a><a class="btn btn-lw" href="tel:+393383043041">338 304 3041</a></div>
+  </div>
+</div>
+
+<section id="contatti">
+  <div class="wrap contact">
+    <div>
+      <div class="kick">Contatti</div>
+      <h2 class="h2" style="margin-bottom:22px">Vieni a trovarci <em>in bottega</em></h2>
+      <div class="row"><span>Indirizzo</span><div>Via Purgatorio, 71<br>Torre del Greco (NA)</div></div>
+      <div class="row"><span>Tel./Fax</span><div><a href="tel:+390818810771"><b>081 881 0771</b></a><br><a href="tel:+390818824253">081 882 4253</a></div></div>
+      <div class="row"><span>Cellulare</span><div><a href="tel:+393383043041">338 304 3041</a></div></div>
+      <div class="row"><span>Email</span><div><a href="mailto:info@tipografiamari.it">info@tipografiamari.it</a></div></div>
+    </div>
+    <div class="map"><iframe title="Mappa" loading="lazy" src="https://www.google.com/maps?q=Via+Purgatorio+71,+Torre+del+Greco+NA&amp;output=embed"></iframe></div>
+  </div>
+</section>
+
+</main>
+
+<main id="wip" class="wip" hidden>
+  <div>
+    <div class="ic">M</div>
+    <div class="kick" id="wip-k">Tipografia Luigi Mari</div>
+    <h1>Pagina in costruzione</h1>
+    <p>Questa sezione sarà disponibile nel nuovo sito completo. Nel frattempo chiamaci o scrivici per qualsiasi lavoro di stampa.</p>
+    <div class="ctas"><a class="btn btn-k" href="#">← Torna alla home</a><a class="btn btn-r" href="tel:+390818810771">☎ 081 881 0771</a></div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Tipografia Luigi Mari</b><br>Bottega artigiana · Via Purgatorio 71, Torre del Greco (NA)</div>
+    <div>Bozza di proposta grafica · non è il sito ufficiale</div>
+  </div>
+</footer>
+
+<a class="fab" href="tel:+390818810771">☎ Chiama</a>
+
+<script>
+(function(){
+  var titles={"p-chi-siamo":"Chi siamo","p-prodotti":"Prodotti","p-timbri":"Timbri e targhe","p-digitale":"Stampa digitale","p-contatti":"Contatti"};
+  var home=document.getElementById('home'),wip=document.getElementById('wip'),menu=document.getElementById('menu');
+  function route(){var h=location.hash.slice(1);menu.classList.remove('open');
+    if(titles[h]){home.hidden=true;wip.hidden=false;document.getElementById('wip-k').textContent=titles[h];window.scrollTo(0,0);}
+    else{home.hidden=false;wip.hidden=true;}}
+  window.addEventListener('hashchange',route);route();
+})();
+</script>
+</body>
+</html>

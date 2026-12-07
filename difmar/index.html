@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bozza di proposta · Difmar Carpenteria Metallica</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--coal:#141618;--iron:#1f2326;--iron-2:#2a2f33;--steel:#8f989f;--zinc:#c3cad0;--paper:#f3f0ea;--white:#fff;--ink:#17191b;--muted:#5f666c;--minio:#c2462a;--minio-d:#a33a22;--line:#e1dcd3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Public Sans",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Big Shoulders Display",Impact,sans-serif;line-height:1;letter-spacing:.01em;text-transform:uppercase}
+[hidden]{display:none!important}
+.photo{filter:contrast(1.06) saturate(.92)}
+
+.top{position:sticky;top:0;z-index:50}
+.proposal{background:#000;color:#ddd;font-size:13px;text-align:center;padding:8px 16px;line-height:1.45}
+.proposal b{color:#fff}
+.proposal a{color:#fff;text-decoration:underline}
+header{position:relative;background:rgba(20,22,24,.97);color:#fff;border-bottom:3px solid var(--minio)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .mark{width:42px;height:42px;flex:none;border:2px solid var(--minio);display:grid;place-items:center;font:900 22px "Big Shoulders Display",Impact,sans-serif;color:#fff}
+.brand b{display:block;font:900 26px "Big Shoulders Display",Impact,sans-serif;letter-spacing:.08em;line-height:1}
+.brand small{display:block;font:500 11.5px "Public Sans",sans-serif;color:var(--steel);letter-spacing:.06em;text-transform:uppercase;margin-top:3px}
+.menu{display:flex;gap:28px;font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#d3d8dc}
+.menu a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;font-weight:700;font-size:15px;transition:.2s;white-space:nowrap;border-radius:3px}
+.btn-r{background:var(--minio);color:#fff}.btn-r:hover{background:var(--minio-d)}
+.btn-w{background:#fff;color:var(--ink)}
+.btn-line{border:1.5px solid rgba(255,255,255,.55);color:#fff}.btn-line:hover{background:rgba(255,255,255,.08)}
+.burger{display:none;background:none;border:0;font-size:26px;cursor:pointer;padding:6px;color:#fff}
+@media(max-width:940px){.menu{display:none}.burger{display:block}.nav .btn{padding:10px 14px;font-size:14px}
+.menu.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--coal);border-bottom:3px solid var(--minio)}
+.menu.open a{padding:16px 24px;border-top:1px solid rgba(255,255,255,.08)}}
+@media(max-width:560px){.proposal{font-size:12px;padding:7px 12px}.brand small{display:none}.nav .btn .t{display:none}.nav{height:64px}.brand b{font-size:23px}}
+
+/* hero */
+.hero{position:relative;background:var(--coal);color:#fff;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:
+ repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 2px,transparent 2px 34px),
+ repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 2px,transparent 2px 34px);
+ -webkit-mask-image:linear-gradient(100deg,transparent 30%,#000 75%);mask-image:linear-gradient(100deg,transparent 30%,#000 75%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:96px 24px 90px}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--zinc);border-left:3px solid var(--minio);padding-left:12px;margin-bottom:24px}
+.hero h1{font-size:clamp(48px,7.4vw,96px);font-weight:900}
+.hero h1 em{font-style:normal;color:var(--minio)}
+.hero p{font-size:18px;max-width:560px;margin:24px 0 34px;color:#c9ced2}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.gate{width:100%;max-width:440px;justify-self:end}
+.gate svg{width:100%;height:auto;display:block}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;padding:64px 24px 56px}.gate{justify-self:start;max-width:340px}}
+@media(max-width:560px){.gate{max-width:210px;justify-self:center}.hero-grid{gap:28px}}
+.facts{position:relative;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(255,255,255,.1)}
+.facts div{padding:26px 24px;border-right:1px solid rgba(255,255,255,.1)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:900 30px "Big Shoulders Display",Impact,sans-serif;text-transform:uppercase;color:#fff;letter-spacing:.02em}
+.facts span{font-size:14px;color:var(--steel)}
+@media(max-width:700px){.facts{grid-template-columns:1fr}.facts div{border-right:0;border-bottom:1px solid rgba(255,255,255,.1);padding:18px 24px}}
+
+section{padding:92px 0;scroll-margin-top:120px}
+.kick{color:var(--minio);font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:12px}
+.h2{font-size:clamp(38px,5vw,60px);font-weight:900;max-width:760px}
+.lead{color:var(--muted);font-size:17px;max-width:620px;margin-top:16px}
+
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;margin-top:48px;background:var(--line);border:2px solid var(--line)}
+@media(max-width:820px){.svc{grid-template-columns:1fr}}
+.card{background:var(--white);padding:34px 32px;display:flex;flex-direction:column;position:relative}
+.card .n{position:absolute;top:26px;right:28px;font:900 44px "Big Shoulders Display",Impact,sans-serif;color:#ece7de;line-height:1}
+.card .ic{width:50px;height:50px;color:var(--minio);margin-bottom:18px}
+.card h3{font-size:30px;font-weight:800;margin-bottom:10px;position:relative}
+.card p{color:var(--muted);font-size:15.5px}
+.card ul{list-style:none;margin-top:18px;display:flex;flex-wrap:wrap;gap:8px}
+.card li{font-size:13.5px;background:var(--paper);border:1px solid var(--line);padding:5px 11px;border-radius:2px}
+.mat{margin-top:16px;font-size:14px;color:var(--ink)}
+.mat b{color:var(--minio)}
+@media(max-width:560px){.card{padding:28px 22px}}
+
+.story{background:var(--iron);color:#fff}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+@media(max-width:900px){.story-grid{grid-template-columns:1fr;gap:40px}}
+.story .lead{color:#b9c0c5}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:520px}
+.duo figure{background:var(--iron-2) repeating-linear-gradient(45deg,rgba(255,255,255,.03) 0 6px,transparent 6px 12px);border:1px solid rgba(255,255,255,.08);aspect-ratio:4/5;overflow:hidden}
+.duo figure:nth-child(2){margin-top:40px}
+.duo img{width:100%;height:100%;object-fit:cover}
+.points{margin-top:30px;display:grid;gap:20px}
+.pt{display:flex;gap:16px}
+.pt .ic{flex:none;width:44px;height:44px;background:var(--minio);color:#fff;display:grid;place-items:center;font:900 20px "Big Shoulders Display",Impact,sans-serif}
+.pt b{display:block;font-size:17px}
+.pt span{color:#b9c0c5;font-size:15px}
+
+.prefa{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:56px 0}
+.prefa .wrap{display:flex;gap:28px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.prefa h3{font-size:clamp(26px,3vw,36px);font-weight:800;max-width:720px}
+.prefa p{color:var(--muted);margin-top:8px;max-width:640px}
+
+.cta{background:var(--minio);color:#fff;padding:56px;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;position:relative;overflow:hidden}
+.cta::after{content:"";position:absolute;right:-40px;top:-40px;width:220px;height:220px;border:22px solid rgba(255,255,255,.08);transform:rotate(45deg)}
+.cta h2{font-size:clamp(32px,4vw,48px);font-weight:900;max-width:620px;position:relative;z-index:1}
+.cta p{color:#fbe3dc;margin-top:10px;position:relative;z-index:1}
+.cta .ctas{position:relative;z-index:1}
+.cta .btn-w:hover{background:var(--coal);color:#fff}
+@media(max-width:560px){.cta{padding:36px 24px}}
+
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:48px}
+@media(max-width:900px){.contact{grid-template-columns:1fr}}
+.row{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.row span{width:96px;flex:none;color:var(--muted);font-size:14px}
+.row div{min-width:0;overflow-wrap:anywhere}
+.map{overflow:hidden;border:2px solid var(--line);min-height:360px;background:#e6e1d8}
+.map iframe{width:100%;height:100%;min-height:360px;border:0;display:block}
+
+footer{background:var(--coal);color:#99a1a7;font-size:14px;padding:38px 0 90px;margin-top:92px;border-top:3px solid var(--minio)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{color:#fff}
+@media(min-width:941px){footer{padding-bottom:38px}}
+.fab{display:none;position:fixed;right:16px;bottom:16px;z-index:60;background:var(--minio);color:#fff;border-radius:999px;padding:14px 20px;font-weight:700;box-shadow:0 10px 28px -8px rgba(0,0,0,.5)}
+@media(max-width:940px){.fab{display:inline-flex}}
+
+.wip{min-height:70vh;display:grid;place-items:center;text-align:center;padding:80px 24px}
+.wip .ic{width:60px;height:60px;margin:0 auto 14px;color:var(--minio)}
+.wip h1{font-size:clamp(44px,6vw,72px);font-weight:900;margin:6px 0 14px}
+.wip p{color:var(--muted);max-width:520px;margin:0 auto 28px;font-size:17px}
+.wip .ctas{justify-content:center}
+.btn-d{background:var(--coal);color:#fff}
+</style>
+</head>
+<body>
+
+<div class="top">
+<div class="proposal"><b>Bozza di proposta realizzata da Neoverso</b> per il nuovo sito di Difmar Carpenteria Metallica · Non è il sito ufficiale · <a href="https://neoverso.it/?a=difmar">Chi siamo</a></div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#"><span class="mark">D</span><span><b>DIFMAR</b><small>Carpenteria metallica · Premana</small></span></a>
+    <nav class="menu" id="menu">
+      <a href="#p-chi-siamo">Chi siamo</a>
+      <a href="#servizi">Servizi</a>
+      <a href="#p-realizzazioni">Realizzazioni</a>
+      <a href="#p-coperture">Coperture</a>
+      <a href="#contatti">Contatti</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:8px">
+      <a class="btn btn-r" href="tel:+390341890705">☎ <span class="t">0341 890705</span></a>
+      <button class="burger" aria-label="Apri il menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+    </div>
+  </div>
+</header>
+</div>
+
+<main id="home">
+
+<section class="hero" style="padding:0">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Fabbro · Carpenteria · Lattoneria</div>
+      <h1>Ferro, acciaio e lamiera <em>lavorati su misura</em></h1>
+      <p>Ringhiere, cancelli, scale, soppalchi, pensiline, grondaie e coperture. Un'azienda di famiglia che dagli anni '70 realizza su disegno e su misura, senza mai tralasciare la tradizione artigianale.</p>
+      <div class="ctas">
+        <a class="btn btn-r" href="tel:+390341890705">☎ Chiama 0341 890705</a>
+        <a class="btn btn-line" href="mailto:info@difmar.it?subject=Richiesta%20informazioni">✉ Scrivici</a>
+      </div>
+    </div>
+    <div class="gate" aria-hidden="true">
+      <svg viewBox="0 0 400 360" fill="none" stroke="currentColor" style="color:#c3cad0">
+        <path d="M20 330H380" stroke-width="4" stroke="#c2462a"/>
+        <rect x="40" y="70" width="320" height="260" stroke-width="5"/>
+        <path d="M40 120H360M40 290H360" stroke-width="4"/>
+        <g stroke-width="3" opacity=".9">
+          <path d="M80 120V290M120 120V290M160 120V290M200 120V290M240 120V290M280 120V290M320 120V290"/>
+        </g>
+        <g stroke-width="3" stroke="#c2462a">
+          <path d="M80 120c0-26 20-40 40-40s40 14 40 40"/><path d="M160 120c0-26 20-40 40-40s40 14 40 40"/><path d="M240 120c0-26 20-40 40-40s40 14 40 40"/>
+        </g>
+        <g stroke-width="2.5" opacity=".75">
+          <circle cx="100" cy="205" r="12"/><circle cx="180" cy="205" r="12"/><circle cx="260" cy="205" r="12"/><circle cx="340" cy="205" r="12"/>
+        </g>
+        <path d="M40 70V40M360 70V40" stroke-width="5"/>
+        <circle cx="40" cy="34" r="8" fill="#c2462a" stroke="none"/><circle cx="360" cy="34" r="8" fill="#c2462a" stroke="none"/>
+      </svg>
+    </div>
+  </div>
+  <div class="wrap facts">
+    <div><b>Dagli anni '70</b><span>azienda a conduzione familiare</span></div>
+    <div><b>Su disegno</b><span>ogni lavoro realizzato su misura</span></div>
+    <div><b>Partner PREFA</b><span>sistemi di copertura a lunga durata</span></div>
+  </div>
+</section>
+
+<section id="servizi">
+  <div class="wrap">
+    <div class="kick">Cosa facciamo</div>
+    <h2 class="h2">Dal cancello di casa alla struttura per l'azienda</h2>
+    <p class="lead">Dal singolo pezzo su disegno alle strutture portanti, fino alle manutenzioni presso le aziende clienti.</p>
+    <div class="svc">
+      <div class="card"><span class="n">01</span>
+        <svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 42h36M10 42V14M38 42V14M10 18h28M10 36h28M17 18v18M24 18v18M31 18v18"/><circle cx="10" cy="11" r="3"/><circle cx="38" cy="11" r="3"/></svg>
+        <h3>Fabbro ferraio</h3>
+        <p>Ringhiere, cancelli e recinzioni, inferriate di sicurezza e corrimano. Anche mobili e arredi da giardino in ferro battuto e oggetti decorativi.</p>
+        <p class="mat"><b>Materiali:</b> ferro verniciato, acciaio inox satinato o lucido, ferro zincato a caldo.</p>
+        <ul><li>Ringhiere</li><li>Cancelli</li><li>Recinzioni</li><li>Inferriate</li><li>Corrimano</li><li>Ferro battuto</li></ul>
+      </div>
+      <div class="card"><span class="n">02</span>
+        <svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 40h36M8 40V12h32v28M8 12l16 14 16-14M8 26h32"/></svg>
+        <h3>Carpenteria metallica</h3>
+        <p>Carpenteria leggera e media: strutture portanti, passerelle in grigliato, soppalchi, pareti divisorie e scale. Pensiline e tettoie con copertura in policarbonato o vetro, per proteggere o abbellire il vostro ingresso.</p>
+        <ul><li>Soppalchi</li><li>Scale</li><li>Pensiline e tettoie</li><li>Basamenti macchine</li><li>Carter di protezione</li><li>Banchi da lavoro</li></ul>
+      </div>
+      <div class="card"><span class="n">03</span>
+        <svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 24L24 8l20 16M9 20v20h30V20"/><path d="M33 12V6h5v10"/></svg>
+        <h3>Lattoneria e coperture</h3>
+        <p>Comignoli, scossaline, grondaie e pluviali in rame, titanio-zinco, inox, preverniciato e alluminio. Coperture con aggraffatura doppia in alluminio, tegole, scandole e pannelli coibentati.</p>
+        <ul><li>Grondaie e pluviali</li><li>Scossaline</li><li>Comignoli</li><li>Coperture in alluminio</li><li>Pannelli coibentati</li></ul>
+      </div>
+      <div class="card"><span class="n">04</span>
+        <svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M30 6a10 10 0 0 0-9 14L7 34a4 4 0 0 0 6 6l14-14a10 10 0 0 0 14-9l-6 6-6-2-2-6z"/></svg>
+        <h3>Lavorazioni e riparazioni</h3>
+        <p>Saldature MIG e TIG, tornitura, fresatura e verniciatura. Riparazioni di ogni genere, sostituzione di serrature e molle delle tapparelle, componenti per camini, restauro di oggetti antichi in ferro.</p>
+        <ul><li>Saldature MIG/TIG</li><li>Tornitura e fresatura</li><li>Verniciatura</li><li>Restauro ferro antico</li><li>Rivestimenti in alluminio per furgoni</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="story">
+  <div class="wrap story-grid">
+    <div class="duo">
+      <figure><img onerror="this.remove()" class="photo" src="https://difmar.it/foto/contfoto.jpg" alt="Lavorazione Difmar" loading="lazy"></figure>
+      <figure><img onerror="this.remove()" class="photo" src="https://difmar.it/foto/chisiamo.jpg" alt="Officina Difmar" loading="lazy"></figure>
+    </div>
+    <div>
+      <div class="kick">Chi siamo</div>
+      <h2 class="h2">Una famiglia di fabbri, dagli anni '70</h2>
+      <p class="lead">Difmar è stata fondata negli anni '70 dai coniugi Fazzini ed è ancora oggi a conduzione familiare. Ci siamo modernizzati, senza mai tralasciare la tradizione artigianale.</p>
+      <div class="points">
+        <div class="pt"><span class="ic">1</span><div><b>Su disegno e su misura</b><span>I nostri prodotti sono realizzati su disegno e su misura, anche per le aziende.</span></div></div>
+        <div class="pt"><span class="ic">2</span><div><b>Un'unica officina per ferro, acciaio e lamiera</b><span>Fabbro, carpenteria e lattoneria sotto lo stesso tetto.</span></div></div>
+        <div class="pt"><span class="ic">3</span><div><b>Anche presso le aziende</b><span>Eseguiamo lavorazioni e manutenzioni direttamente presso le aziende clienti.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="prefa">
+  <div class="wrap">
+    <div>
+      <div class="kick">Coperture</div>
+      <h3>Siamo partner per l'installazione dei sistemi di copertura a lunga durata PREFA</h3>
+      <p>Coperture con aggraffatura doppia in alluminio, oltre a tegole, scandole e pannelli coibentati.</p>
+    </div>
+    <a class="btn btn-d" href="tel:+390341890705">☎ Parliamone</a>
+  </div>
+</div>
+
+<section style="padding-bottom:0">
+<div class="wrap">
+  <div class="cta">
+    <div><h2>Hai un progetto in ferro, acciaio o lamiera?</h2><p>Chiamaci o mandaci un disegno con le misure: ne parliamo insieme.</p></div>
+    <div class="ctas"><a class="btn btn-w" href="tel:+390341890705">☎ 0341 890705</a><a class="btn btn-line" href="mailto:info@difmar.it?subject=Richiesta%20informazioni">✉ info@difmar.it</a></div>
+  </div>
+</div>
+</section>
+
+<section id="contatti">
+  <div class="wrap contact">
+    <div>
+      <div class="kick">Contatti</div>
+      <h2 class="h2" style="margin-bottom:22px">Dove siamo</h2>
+      <div class="row"><span>Indirizzo</span><div>Zona Industriale Giabbio<br>23834 Premana (LC)</div></div>
+      <div class="row"><span>Telefono</span><div><a href="tel:+390341890705"><b>0341 890705</b></a> (anche fax)</div></div>
+      <div class="row"><span>Email</span><div><a href="mailto:info@difmar.it">info@difmar.it</a></div></div>
+      <div class="row"><span>PEC</span><div>difmar@pec.it</div></div>
+    </div>
+    <div class="map"><iframe title="Mappa Difmar" loading="lazy" src="https://www.google.com/maps?q=Zona+Industriale+Giabbio,+23834+Premana+LC&output=embed"></iframe></div>
+  </div>
+</section>
+
+</main>
+
+<main id="wip" class="wip" hidden>
+  <div>
+    <svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M30 6a10 10 0 0 0-9 14L7 34a4 4 0 0 0 6 6l14-14a10 10 0 0 0 14-9l-6 6-6-2-2-6z"/></svg>
+    <div class="kick" id="wip-k">Difmar</div>
+    <h1>Pagina in costruzione</h1>
+    <p>Questa sezione sarà disponibile nel nuovo sito completo. Nel frattempo chiamaci o scrivici per il tuo lavoro su misura.</p>
+    <div class="ctas"><a class="btn btn-d" href="#">← Torna alla home</a><a class="btn btn-r" href="tel:+390341890705">☎ 0341 890705</a></div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Difmar Carpenteria Metallica di Fazzini Morena</b><br>Zona Industriale Giabbio, 23834 Premana (LC) · P.IVA 02930690132 · REA Lecco 302280</div>
+    <div>Bozza di proposta grafica · non è il sito ufficiale</div>
+  </div>
+</footer>
+
+<a class="fab" href="tel:+390341890705">☎ Chiama</a>
+
+<script>
+(function(){
+  var titles={"p-chi-siamo":"Chi siamo","p-realizzazioni":"Realizzazioni","p-coperture":"Lattoneria e coperture"};
+  var home=document.getElementById('home'),wip=document.getElementById('wip'),menu=document.getElementById('menu');
+  function route(){var h=location.hash.slice(1);menu.classList.remove('open');
+    if(titles[h]){home.hidden=true;wip.hidden=false;document.getElementById('wip-k').textContent=titles[h];window.scrollTo(0,0);}
+    else{home.hidden=false;wip.hidden=true;var el=h&&document.getElementById(h);if(el){el.scrollIntoView();}}}
+  window.addEventListener('hashchange',route);route();
+})();
+</script>
+</body>
+</html>
