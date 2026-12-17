@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bozza di proposta · Val-Impianti S.r.l.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0c1b2e;--muted:#566578;--bg:#f3f6f9;--paper:#fff;--navy:#0b2440;--navy-2:#123257;--blue:#1559a8;--blue-d:#0f467f;--cyan:#1798c4;--amber:#f0a419;--amber-d:#d68c06;--line:#dfe6ee;--grid:rgba(21,89,168,.07)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"IBM Plex Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img,svg{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{line-height:1.12;letter-spacing:-.02em;font-weight:700}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+[hidden]{display:none!important}
+.proposal{background:#0a0f16;color:#dfe5ec;font-size:13px;text-align:center;padding:9px 16px}
+.proposal b{color:#fff}
+.proposal a{color:#fff;text-decoration:underline}
+
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand .logo{flex:none;background:#fff;border:1px solid var(--line);border-radius:8px;padding:4px 8px}
+.brand .logo img{height:36px;width:auto}
+.brand .name{font-weight:700;font-size:18px;letter-spacing:-.01em;white-space:nowrap}
+.brand small{display:block;font-weight:500;font-size:12px;color:var(--muted);letter-spacing:0}
+.menu{display:flex;gap:24px;font-size:15px;font-weight:500}
+.menu a:hover{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:8px;font-weight:600;font-size:15px;transition:.2s;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-a{background:var(--amber);color:#1b1304}.btn-a:hover{background:var(--amber-d)}
+.btn-b{background:var(--blue);color:#fff}.btn-b:hover{background:var(--blue-d)}
+.btn-w{background:#fff;color:var(--ink)}
+.btn-line{border:1.5px solid var(--blue);color:var(--blue)}.btn-line:hover{background:#e8f0fa}
+.btn-wl{border:1.5px solid rgba(255,255,255,.65);color:#fff}.btn-wl:hover{background:rgba(255,255,255,.08)}
+.burger{display:none;background:none;border:0;font-size:26px;cursor:pointer;padding:6px;color:var(--ink)}
+@media(max-width:1000px){.menu{display:none}.burger{display:block}.nav .btn{padding:10px 14px;font-size:14px}
+.menu.open{display:flex;position:absolute;top:74px;left:0;right:0;flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 24px -12px rgba(0,0,0,.2)}
+.menu.open a{padding:16px 24px;border-top:1px solid var(--line)}}
+@media(max-width:560px){.brand small{display:none}.brand .name{font-size:16px}.nav .btn .t{display:none}.brand .logo img{height:30px}}
+
+/* hero */
+.hero{position:relative;padding:88px 0 84px;overflow:hidden;background-color:#eaf0f6;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:32px 32px;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+@media(max-width:960px){.hero-grid{grid-template-columns:1fr;gap:40px}}
+.tag{display:inline-flex;gap:8px;align-items:center;background:#fff;border:1px solid var(--line);padding:7px 14px;border-radius:999px;font-size:13px;margin-bottom:22px;color:var(--muted)}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--amber);display:inline-block}
+.slogan{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+.hero h1{font-size:clamp(34px,5vw,58px);max-width:680px}
+.hero h1 span{color:var(--blue)}
+.hero p.lead-h{font-size:18px;max-width:560px;margin:20px 0 30px;color:#3c4b5d}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:40px;margin-top:48px}
+@media(max-width:640px){.facts{grid-template-columns:1fr 1fr;gap:18px 20px;margin-top:36px}.facts b{font-size:22px}}
+.facts b{display:block;font-size:26px;font-weight:700;color:var(--navy)}
+.facts span{font-size:14px;color:var(--muted)}
+.mapcard{background:var(--navy);color:#fff;border-radius:18px;padding:24px 24px 18px;box-shadow:0 30px 60px -30px rgba(11,36,64,.55)}
+.mapcard .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:#9fb6cf;margin-bottom:6px}
+.mapcard .hd b{color:#fff;font-size:15px;font-weight:600}
+.mapcard svg{width:100%;height:auto}
+.mapcard .lg{display:flex;flex-wrap:wrap;gap:16px;font-size:12.5px;color:#9fb6cf;margin-top:6px}
+.mapcard .lg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+
+section{padding:96px 0}
+.kick{color:var(--blue);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px;font-family:"IBM Plex Mono",monospace}
+.h2{font-size:clamp(30px,3.6vw,44px);max-width:680px}
+.lead{color:var(--muted);font-size:17px;max-width:600px;margin-top:14px}
+
+/* servizi */
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:48px}
+@media(max-width:1040px){.svc{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.svc{grid-template-columns:1fr}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 24px;display:flex;flex-direction:column;position:relative;overflow:hidden;transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 20px 40px -24px rgba(12,27,46,.4)}
+.card::before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:var(--blue)}
+.card.c2::before{background:var(--amber)}.card.c3::before{background:var(--cyan)}.card.c4::before{background:#7b8a9c}
+.card .ic{width:52px;height:52px;border-radius:12px;background:#e8f0fa;color:var(--blue);display:grid;place-items:center;margin-bottom:18px}
+.card.c2 .ic{background:#fdf2dc;color:#b77600}.card.c3 .ic{background:#e2f4fa;color:#0f7fa6}.card.c4 .ic{background:#edf0f3;color:#53606f}
+.card .ic svg{width:28px;height:28px}
+.card .num{position:absolute;right:20px;top:22px;font-size:12px;color:#9aa8b8}
+.card h3{font-size:21px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:15px;flex:1}
+.card ul{list-style:none;margin:16px 0 0;font-size:14px}
+.card li{padding:6px 0;border-top:1px solid var(--line);display:flex;gap:8px}
+.card li::before{content:"›";color:var(--blue);font-weight:700}
+.card .more{margin-top:16px;font-weight:600;font-size:14px;color:var(--blue)}
+
+/* per chi */
+.who{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.who-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:44px}
+@media(max-width:860px){.who-grid{grid-template-columns:1fr}}
+.panel{border:1px solid var(--line);border-radius:16px;padding:32px;background:var(--bg)}
+.panel.dark{background:var(--navy);color:#fff;border-color:var(--navy)}
+.panel .lab{font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:10px}
+.panel.dark .lab{color:#7fc4e6}
+.panel h3{font-size:24px;margin-bottom:10px}
+.panel p{color:var(--muted);font-size:15.5px}
+.panel.dark p{color:#bccbdb}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chips span{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 13px;font-size:14px}
+.panel.dark .chips span{background:var(--navy-2);border-color:rgba(255,255,255,.12);color:#e2ebf4}
+.checks{list-style:none;margin-top:18px;display:grid;gap:10px}
+.checks li{display:flex;gap:12px;font-size:15.5px}
+.checks li::before{content:"";flex:none;width:20px;height:20px;margin-top:2px;border-radius:6px;background:var(--amber) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' fill='none' stroke='%231b1304' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+
+/* storia */
+.hist-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+@media(max-width:960px){.hist-grid{grid-template-columns:1fr;gap:36px}}
+.tl{position:relative;list-style:none;padding-left:30px}
+.tl::before{content:"";position:absolute;left:8px;top:8px;bottom:8px;width:2px;background:repeating-linear-gradient(var(--blue) 0 6px,transparent 6px 11px)}
+.tl li{position:relative;padding:0 0 26px}
+.tl li::before{content:"";position:absolute;left:-28px;top:6px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--blue)}
+.tl li.now::before{background:var(--amber);border-color:var(--amber)}
+.tl .yr{font-size:13px;color:var(--blue);font-weight:600}
+.tl b{display:block;font-size:17px;margin:2px 0 2px}
+.tl span{color:var(--muted);font-size:15px}
+
+.cta{background:linear-gradient(120deg,var(--navy),var(--blue));color:#fff;border-radius:20px;padding:56px;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;position:relative;overflow:hidden}
+.cta::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:28px 28px;pointer-events:none}
+.cta>*{position:relative;z-index:1}
+.cta h2{font-size:clamp(26px,3.2vw,38px);max-width:600px}
+.cta p{color:#cfdeef;margin-top:10px;max-width:560px}
+@media(max-width:600px){.cta{padding:36px 24px}}
+
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:48px}
+@media(max-width:960px){.contact{grid-template-columns:1fr}}
+.row{display:flex;gap:16px;padding:15px 0;border-bottom:1px solid var(--line)}
+.row>span{width:110px;flex:none;color:var(--muted);font-size:14px}
+.row a{color:var(--blue);font-weight:600;word-break:break-word}
+.row small{display:block;color:var(--muted);font-size:13.5px}
+.map{border-radius:16px;overflow:hidden;border:1px solid var(--line);min-height:380px;background:#e5ebf1}
+.map iframe{width:100%;height:100%;min-height:380px;border:0}
+
+footer{background:var(--navy);color:#9fb3c8;font-size:14px;padding:38px 0;margin-top:96px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.fab{display:none;position:fixed;right:16px;bottom:16px;z-index:60;background:var(--amber);color:#1b1304;border-radius:999px;padding:14px 20px;font-weight:700;box-shadow:0 10px 28px -8px rgba(0,0,0,.45);align-items:center;gap:8px}
+.fab svg{width:18px;height:18px}
+@media(max-width:1000px){.fab{display:inline-flex}}
+
+.wip{min-height:70vh;display:grid;place-items:center;text-align:center;padding:80px 24px}
+.wip .ic{width:64px;height:64px;margin:0 auto 14px;color:var(--blue)}
+.wip h1{font-size:clamp(34px,5vw,56px);margin:6px 0 14px}
+.wip p{color:var(--muted);max-width:520px;margin:0 auto 28px;font-size:17px}
+.wip .ctas{justify-content:center}
+section[id]{scroll-margin-top:84px}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></g></symbol>
+  <symbol id="i-tower" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v13M8.5 22L12 9l3.5 13M9.6 17.5h4.8"/><circle cx="12" cy="7" r="1.6"/><path d="M8.3 3.6a5.2 5.2 0 0 0 0 6.8M15.7 3.6a5.2 5.2 0 0 1 0 6.8M5.6 1.6a8.6 8.6 0 0 0 0 10.8M18.4 1.6a8.6 8.6 0 0 1 0 10.8"/></g></symbol>
+  <symbol id="i-dig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="17" width="12" height="4" rx="2"/><path d="M3 17v-5h7l2 2v3"/><path d="M5 12V9h3l1.5 3"/><path d="M12 14l4-8 5 3"/><path d="M21 9l1 4h-4z"/></g></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13h18l-2.5-6h-13z"/><path d="M9.5 7l-1 6M14.5 7l1 6M4.3 10h15.4"/><path d="M7 13v8M17 13v8M5 21h14"/></g></symbol>
+  <symbol id="i-house" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></g></symbol>
+  <symbol id="i-tools" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3 17.8V21h3.2l6.3-6.3a4 4 0 0 0 5.2-5.4l-2.4 2.4-2.6-.6-.6-2.6z"/></g></symbol>
+</svg>
+
+<div class="proposal"><b>Bozza di proposta</b> realizzata da Neoverso per il nuovo sito di Val-Impianti S.r.l. · Non è il sito ufficiale · <a href="https://neoverso.it/?a=val-impianti">Chi siamo</a></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#"><span class="logo"><img src="https://8f164097ea.cbaul-cdnwnd.com/8fad80ed4bf6b3a42b02be8721b096c4/200000019-07dbb09cfa/logo1CAD50S95.jpg?ph=8f164097ea" alt="Logo Val-Impianti" onerror="this.parentNode.remove()"></span><span class="name">Val-Impianti S.r.l.<small>Telecomunicazioni · Scavi · Energia</small></span></a>
+    <nav class="menu" id="menu">
+      <a href="#storia">Chi siamo</a>
+      <a href="#p-telecomunicazioni">Telecomunicazioni</a>
+      <a href="#p-escavazioni">Escavazioni</a>
+      <a href="#p-energia">Energia</a>
+      <a href="#p-ristrutturazioni">Ristrutturazioni</a>
+      <a href="#contatti">Contatti</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:8px">
+      <a class="btn btn-a" href="tel:+390141659231"><svg><use href="#i-phone"/></svg><span class="t">0141 659231</span></a>
+      <button class="burger" aria-label="Apri il menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="home">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="tag"><i></i> Baldichieri d'Asti · Asti, Torino e provincia</div>
+      <div class="slogan mono">La sinergia che crea il futuro</div>
+      <h1>Reti di telecomunicazione, scavi e impianti <span>dal 2000</span></h1>
+      <p class="lead-h">Nasciamo per portare le telecomunicazioni anche nelle zone più lontane, lavorando con i grandi operatori del settore. Oggi eseguiamo anche scavi e allacci per privati, coperture fotovoltaiche e ristrutturazioni.</p>
+      <div class="ctas">
+        <a class="btn btn-a" href="tel:+390141659231"><svg><use href="#i-phone"/></svg>Chiama 0141 659231</a>
+        <a class="btn btn-line" href="mailto:info@valimpianti.com?subject=Richiesta%20informazioni"><svg><use href="#i-mail"/></svg>Scrivici</a>
+      </div>
+      <div class="facts">
+        <div><b>dal 2000</b><span>nelle telecomunicazioni</span></div>
+        <div><b>4 settori</b><span>reti, scavi, energia, ristrutturazioni</span></div>
+        <div><b>Piemonte</b><span>cantieri ad Asti, Torino e provincia</span></div>
+      </div>
+    </div>
+
+    <div class="mapcard" aria-label="Le tappe di Val-Impianti tra Valle d'Aosta e Piemonte">
+      <div class="hd"><b>Le nostre tappe</b><span class="mono">VdA · Piemonte</span></div>
+      <svg viewBox="0 0 400 420" role="img" aria-label="Schema delle sedi: Pont-Saint-Martin, Biella, Asti, Torino">
+        <defs>
+          <pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.06)"/></pattern>
+        </defs>
+        <rect width="400" height="420" fill="url(#g)"/>
+        <!-- tracciati -->
+        <path d="M143 72 L238 89" stroke="#7fc4e6" stroke-width="2" stroke-dasharray="6 6" fill="none" opacity=".55"/>
+        <path d="M143 72 C150 200 230 300 262 362" stroke="#7fc4e6" stroke-width="2.4" stroke-dasharray="7 6" fill="none"/>
+        <path d="M262 362 C210 350 140 330 98 296" stroke="#f0a419" stroke-width="2.4" stroke-dasharray="7 6" fill="none"/>
+        <!-- nodi -->
+        <circle cx="143" cy="72" r="9" fill="#7fc4e6"/><circle cx="143" cy="72" r="16" fill="none" stroke="#7fc4e6" opacity=".35"/>
+        <circle cx="238" cy="89" r="7" fill="none" stroke="#7fc4e6" stroke-width="2.4"/>
+        <circle cx="98" cy="296" r="9" fill="#f0a419"/>
+        <circle cx="262" cy="362" r="11" fill="#f0a419"/><circle cx="262" cy="362" r="20" fill="none" stroke="#f0a419" opacity=".4"/>
+        <!-- etichette -->
+        <g font-family="IBM Plex Sans, sans-serif" fill="#fff">
+          <text x="160" y="60" font-size="15" font-weight="600">Pont-Saint-Martin</text>
+          <text x="160" y="42" font-size="12" fill="#9fb6cf" font-family="IBM Plex Mono, monospace">2000 · prima sede</text>
+          <text x="252" y="112" font-size="14" font-weight="600">Biella</text>
+          <text x="252" y="128" font-size="12" fill="#9fb6cf" font-family="IBM Plex Mono, monospace">fino al 2010</text>
+          <text x="28" y="270" font-size="15" font-weight="600">Torino</text>
+          <text x="28" y="254" font-size="12" fill="#9fb6cf" font-family="IBM Plex Mono, monospace">dal 2010</text>
+          <text x="160" y="400" font-size="15" font-weight="600">Asti · Baldichieri</text>
+          <text x="290" y="356" font-size="12" fill="#9fb6cf" font-family="IBM Plex Mono, monospace">dal 2005</text>
+        </g>
+      </svg>
+      <div class="lg"><span><i style="background:#7fc4e6"></i>Valle d'Aosta e Biella</span><span><i style="background:#f0a419"></i>Asti, Torino e provincia</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="servizi">
+  <div class="wrap">
+    <div class="kick">Cosa facciamo</div>
+    <h2 class="h2">Quattro settori, un'unica impresa</h2>
+    <p class="lead">Dalle reti degli operatori di telefonia agli scavi per l'allaccio di una casa: lavori in strada e in proprietà privata.</p>
+    <div class="svc">
+      <div class="card c1"><span class="num mono">01</span><div class="ic"><svg><use href="#i-tower"/></svg></div>
+        <h3>Telecomunicazioni</h3><p>Il nostro settore d'origine: lavori sulle reti di telecomunicazione in collaborazione con operatori e imprese del settore.</p>
+        <ul><li>Reti di telefonia</li><li>Infrastrutture di rete</li><li>Cantieri ad Asti, Torino e provincia</li></ul></div>
+      <div class="card c2"><span class="num mono">02</span><div class="ic"><svg><use href="#i-dig"/></svg></div>
+        <h3>Escavazioni</h3><p>Soprattutto scavi stradali per la posa di infrastrutture, ma anche lavori per privati e piccole e medie opere.</p>
+        <ul><li>Tubazioni elettriche e telefoniche</li><li>Allacci alla rete idrica</li><li>Collegamenti fognari</li><li>Giardini</li></ul></div>
+      <div class="card c3"><span class="num mono">03</span><div class="ic"><svg><use href="#i-sun"/></svg></div>
+        <h3>Energia</h3><p>Coperture per auto con pannelli fotovoltaici integrati.</p></div>
+      <div class="card c4"><span class="num mono">04</span><div class="ic"><svg><use href="#i-house"/></svg></div>
+        <h3>Ristrutturazioni</h3><p>Settore che affianca le nostre attività dalla fine del 2010. Raccontaci il lavoro che hai in mente.</p>
+        <a class="more" href="tel:+390141659231">Chiedi informazioni →</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="who">
+  <div class="wrap">
+    <div class="kick">Per chi lavoriamo</div>
+    <h2 class="h2">Per gli operatori delle reti e per chi deve allacciare casa</h2>
+    <div class="who-grid">
+      <div class="panel dark">
+        <div class="lab mono">Aziende e operatori</div>
+        <h3>Partner delle telecomunicazioni dal 2000</h3>
+        <p>Fin dalla nascita abbiamo avviato collaborazioni e partnership con grandi operatori e imprese delle telecomunicazioni, tra cui:</p>
+        <div class="chips"><span>Telecom</span><span>Fastweb</span><span>Wind</span><span>Vodafone</span><span>Sirti</span><span>Sielte</span><span>Alpitel</span></div>
+      </div>
+      <div class="panel">
+        <div class="lab mono">Privati e piccole opere</div>
+        <h3>Scavi e allacci per la tua proprietà</h3>
+        <p>Oltre ai grandi cantieri stradali seguiamo anche i lavori dei privati.</p>
+        <ul class="checks">
+          <li>Scavi per tubazioni elettriche e telefoniche</li>
+          <li>Allacci alla rete idrica</li>
+          <li>Collegamenti alla rete fognaria</li>
+          <li>Scavi per giardini</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="storia">
+  <div class="wrap hist-grid">
+    <div>
+      <div class="kick">Chi siamo</div>
+      <h2 class="h2">Dalla Valle d'Aosta al Piemonte</h2>
+      <p class="lead">Val-Impianti nasce nel 2000 con un obiettivo preciso: portare le telecomunicazioni nelle zone meno servite e più lontane dalla tecnologia. Il nome viene dalla prima sede, in Valle d'Aosta. Negli anni l'impresa si è spostata dove serviva, fino a diventare una delle ditte più conosciute nelle telecomunicazioni in Piemonte e Valle d'Aosta.</p>
+    </div>
+    <ol class="tl">
+      <li><div class="yr mono">2000</div><b>Nasce Val-Impianti</b><span>Prima sede a Pont-Saint-Martin, in Valle d'Aosta, e subito le prime collaborazioni con gli operatori di telecomunicazioni.</span></li>
+      <li><div class="yr mono">Due anni dopo</div><b>Il cantiere di Biella</b><span>Apre la seconda base operativa, in Piemonte.</span></li>
+      <li><div class="yr mono">Dicembre 2005</div><b>Il cantiere di Asti</b><span>Acquisisce un cantiere ad Asti.</span></li>
+      <li><div class="yr mono">Maggio 2010</div><b>Torino e provincia</b><span>Chiude Biella per concentrare le forze su Torino e provincia.</span></li>
+      <li class="now"><div class="yr mono">Fine 2010</div><b>Nuovi settori</b><span>Accanto alle telecomunicazioni nascono Energia, Escavazioni e Ristrutturazioni.</span></li>
+    </ol>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="cta">
+    <div><h2>Hai uno scavo, un allaccio o un cantiere da affidare?</h2><p>Chiamaci in ufficio o scrivici: raccontaci il lavoro e chiedi un preventivo.</p></div>
+    <div class="ctas"><a class="btn btn-a" href="tel:+390141659231"><svg><use href="#i-phone"/></svg>0141 659231</a><a class="btn btn-wl" href="mailto:info@valimpianti.com?subject=Richiesta%20preventivo"><svg><use href="#i-mail"/></svg>info@valimpianti.com</a></div>
+  </div>
+</div>
+
+<section id="contatti">
+  <div class="wrap contact">
+    <div>
+      <div class="kick">Contatti</div>
+      <h2 class="h2" style="margin-bottom:22px">Dove siamo</h2>
+      <div class="row"><span>Sede</span><div>Via G. Marconi, 33<br>14011 Baldichieri d'Asti (AT)</div></div>
+      <div class="row"><span>Telefono</span><div><a href="tel:+390141659231">0141 659231</a></div></div>
+      <div class="row"><span>Fax</span><div>0141 659554</div></div>
+      <div class="row"><span>Email</span><div><a href="mailto:info@valimpianti.com">info@valimpianti.com</a></div></div>
+      <div class="row"><span>Referente</span><div>Decimo Tunno<small>Amministratore delegato</small><a href="tel:+393355799992">+39 335 579 9992</a></div></div>
+    </div>
+    <div class="map"><iframe title="Mappa della sede Val-Impianti" loading="lazy" src="https://www.google.com/maps?q=Via+G.+Marconi+33,+14011+Baldichieri+d'Asti+AT&output=embed"></iframe></div>
+  </div>
+</section>
+
+</main>
+
+<main id="wip" class="wip" hidden>
+  <div>
+    <svg class="ic"><use href="#i-tools"/></svg>
+    <div class="kick" id="wip-k">Val-Impianti</div>
+    <h1>Pagina in costruzione</h1>
+    <p>Questa sezione sarà disponibile nel nuovo sito completo. Nel frattempo chiamaci o scrivici per informazioni e preventivi.</p>
+    <div class="ctas"><a class="btn btn-b" href="#">← Torna alla home</a><a class="btn btn-a" href="tel:+390141659231"><svg><use href="#i-phone"/></svg>0141 659231</a></div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>Val-Impianti S.r.l. · Via G. Marconi 33, 14011 Baldichieri d'Asti (AT) · Tel. 0141 659231</div>
+    <div>Bozza di proposta grafica · non è il sito ufficiale</div>
+  </div>
+</footer>
+
+<a class="fab" href="tel:+390141659231"><svg><use href="#i-phone"/></svg>Chiama</a>
+
+<script>
+(function(){
+  var titles={"p-chi-siamo":"Chi siamo","p-telecomunicazioni":"Telecomunicazioni","p-escavazioni":"Escavazioni","p-energia":"Energia","p-ristrutturazioni":"Ristrutturazioni"};
+  var home=document.getElementById('home'),wip=document.getElementById('wip'),menu=document.getElementById('menu');
+  function route(){var h=location.hash.slice(1);menu.classList.remove('open');
+    if(titles[h]){home.hidden=true;wip.hidden=false;document.getElementById('wip-k').textContent=titles[h];window.scrollTo(0,0);}
+    else{home.hidden=false;wip.hidden=true;var t=h&&document.getElementById(h);if(t)setTimeout(function(){t.scrollIntoView();},0);}}
+  window.addEventListener('hashchange',route);route();
+})();
+</script>
+</body>
+</html>

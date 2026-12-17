@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bozza di proposta · Elettrauto Sempione</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14171b;--muted:#5d646d;--bg:#f2f2ef;--paper:#fff;--dark:#111417;--dark-2:#1a1f24;--dark-3:#232a31;--amber:#f5b301;--amber-d:#d99c00;--line:#e2e2dc;--soft:#a7b0b9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Barlow Condensed",Archivo,sans-serif;line-height:1.02;letter-spacing:.005em;text-transform:uppercase}
+[hidden]{display:none!important}
+svg.i{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.proposal{background:#000;color:#ddd;font-size:13px;text-align:center;padding:9px 16px}
+.proposal b{color:#fff}
+.proposal a{color:#fff;text-decoration:underline}
+
+header{position:sticky;top:0;z-index:50;background:rgba(17,20,23,.97);backdrop-filter:blur(8px);color:#fff;border-bottom:3px solid var(--amber)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand .mk{flex:none;width:42px;height:42px;border-radius:8px;background:var(--amber);color:var(--dark);display:grid;place-items:center}
+.brand .mk svg{width:24px;height:24px;stroke:var(--dark);fill:none;stroke-width:2.2;stroke-linejoin:round}
+.brand b{display:block;font:800 23px/1 "Barlow Condensed",sans-serif;letter-spacing:.03em;text-transform:uppercase}
+.brand small{display:block;font:500 12px Inter;color:var(--soft);margin-top:3px;white-space:nowrap}
+.menu{display:flex;gap:28px;font-size:15px;font-weight:500;color:#d5dadf}
+.menu a:hover{color:var(--amber)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:8px;font-weight:700;font-size:15px;transition:.2s;white-space:nowrap}
+.btn-a{background:var(--amber);color:var(--dark)}.btn-a:hover{background:var(--amber-d)}
+.btn-w{background:#fff;color:var(--ink)}
+.btn-line{border:1.5px solid rgba(255,255,255,.55);color:#fff}.btn-line:hover{background:rgba(255,255,255,.08)}
+.burger{display:none;background:none;border:0;font-size:26px;cursor:pointer;padding:6px;color:#fff}
+@media(max-width:960px){.menu{display:none}.burger{display:block}.nav .btn{padding:10px 14px;font-size:14px}
+.menu.open{display:flex;position:absolute;top:74px;left:0;right:0;flex-direction:column;gap:0;background:var(--dark);border-bottom:3px solid var(--amber)}
+.menu.open a{padding:16px 24px;border-top:1px solid rgba(255,255,255,.08)}}
+@media(max-width:560px){.brand small{display:none}.brand b{font-size:20px}.nav .btn .t{display:none}.wrap{padding:0 16px}}
+
+.hero{position:relative;color:#fff;padding:120px 0 110px;overflow:hidden;background:
+radial-gradient(900px 500px at 85% 20%,rgba(245,179,1,.16),transparent 60%),
+repeating-linear-gradient(135deg,rgba(255,255,255,.025) 0 2px,transparent 2px 22px),
+linear-gradient(160deg,#171b20,#0d1013)}
+.hero::after{content:"";position:absolute;right:-60px;bottom:-60px;width:420px;height:420px;border-radius:50%;border:58px solid rgba(255,255,255,.035);box-shadow:0 0 0 70px rgba(255,255,255,.018)}
+.hero .wrap{position:relative;z-index:1}
+@media(max-width:560px){.hero{padding:64px 0 72px}.facts{margin-top:42px}}
+.tag{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);padding:7px 14px;border-radius:999px;font-size:13px;margin-bottom:22px;color:#d5dadf}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--amber);display:inline-block}
+.hero h1{font-size:clamp(44px,6.6vw,84px);max-width:860px;font-weight:800}
+.hero h1 span{color:var(--amber)}
+.hero p{font-size:19px;max-width:620px;margin:22px 0 34px;color:#c9d0d6}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:54px;margin-top:62px;padding-top:30px;border-top:1px solid rgba(255,255,255,.1)}
+@media(max-width:760px){.facts{grid-template-columns:1fr;gap:18px}}
+.facts b{display:block;font:800 36px/1.05 "Barlow Condensed",sans-serif;color:var(--amber);text-transform:uppercase}
+.facts span{font-size:14px;color:#a7b0b9}
+
+section{padding:96px 0}
+@media(max-width:560px){section{padding:68px 0}}
+.kick{color:var(--amber-d);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}
+.h2{font-size:clamp(36px,4.4vw,54px);font-weight:800;max-width:720px}
+.lead{color:var(--muted);font-size:17px;max-width:620px;margin-top:14px}
+
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:48px}
+@media(max-width:820px){.feat{grid-template-columns:1fr}}
+.fcard{position:relative;background:var(--dark);color:#fff;border-radius:14px;padding:34px;overflow:hidden}
+.fcard::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--amber)}
+.fcard .ic{width:54px;height:54px;border-radius:12px;background:rgba(245,179,1,.14);color:var(--amber);display:grid;place-items:center;margin-bottom:18px}
+.fcard .ic svg.i{width:30px;height:30px}
+.fcard h3{font-size:34px;font-weight:800}
+.fcard p{color:#c9d0d6;font-size:16px;margin:8px 0 20px;max-width:440px}
+.fcard .lab{position:absolute;right:22px;top:22px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--dark);background:var(--amber);border-radius:999px;padding:4px 11px}
+
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+@media(max-width:960px){.svc{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.svc{grid-template-columns:1fr}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;gap:16px;align-items:flex-start;transition:.25s}
+.card:hover{transform:translateY(-3px);box-shadow:0 18px 36px -24px rgba(17,20,23,.45);border-color:#d3d3cb}
+.card .ic{flex:none;width:48px;height:48px;border-radius:10px;background:var(--dark);color:var(--amber);display:grid;place-items:center}
+.card h3{font-size:23px;font-weight:700;margin-bottom:4px}
+.card p{color:var(--muted);font-size:14.5px}
+.card a{display:inline-block;margin-top:8px;font-size:14px;font-weight:700;color:var(--ink);border-bottom:2px solid var(--amber)}
+
+.about{background:var(--dark);color:#fff}
+.about-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:60px;align-items:center}
+@media(max-width:960px){.about-grid{grid-template-columns:1fr;gap:36px}}
+.about .kick{color:var(--amber)}
+.about .lead{color:#b9c1c8}
+.ph{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/3;background:
+repeating-linear-gradient(135deg,rgba(255,255,255,.03) 0 2px,transparent 2px 18px),linear-gradient(150deg,var(--dark-3),var(--dark-2));display:grid;place-items:center;border:1px solid rgba(255,255,255,.08)}
+.ph .fb{text-align:center;color:#6f7982;font:800 30px/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em}
+.ph .fb span{display:block;color:var(--amber);font-size:56px}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:contrast(1.05) saturate(1.05)}
+.points{margin-top:30px;display:grid;gap:18px}
+.pt{display:flex;gap:16px}
+.pt .n{flex:none;width:46px;height:46px;border-radius:10px;background:var(--amber);color:var(--dark);display:grid;place-items:center;font:800 20px "Barlow Condensed",sans-serif}
+.pt b{display:block;font-size:17px}
+.pt span{color:#b9c1c8;font-size:15px}
+
+.cta{position:relative;overflow:hidden;background:var(--amber);color:var(--dark);border-radius:20px;padding:56px;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;margin-top:96px}
+.cta::after{content:"";position:absolute;right:-80px;top:-80px;width:260px;height:260px;border-radius:50%;border:40px solid rgba(17,20,23,.07)}
+.cta>*{position:relative;z-index:1}
+.cta h2{font-size:clamp(32px,3.8vw,46px);font-weight:800;max-width:620px}
+.cta p{color:#3a3320;margin-top:10px;max-width:560px;font-size:16.5px}
+.cta .btn-d{background:var(--dark);color:#fff}.cta .btn-d:hover{background:#000}
+.cta .btn-o{border:1.5px solid var(--dark);color:var(--dark)}
+@media(max-width:560px){.cta{padding:36px 22px;margin-top:68px}}
+
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:48px}
+@media(max-width:960px){.contact{grid-template-columns:1fr}}
+.row{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.row span{width:100px;flex:none;color:var(--muted);font-size:14px}
+.row div{min-width:0;overflow-wrap:anywhere}
+.row a{border-bottom:2px solid var(--amber)}
+.map{border-radius:16px;overflow:hidden;border:1px solid var(--line);min-height:360px;background:#e6e6e0}
+.map iframe{width:100%;height:100%;min-height:360px;border:0;display:block}
+
+footer{background:var(--dark);color:#98a2ab;font-size:14px;padding:38px 0 96px;border-top:3px solid var(--amber)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(min-width:961px){footer{padding-bottom:38px}}
+.fab{display:none;position:fixed;right:16px;bottom:16px;z-index:60;background:var(--amber);color:var(--dark);border-radius:999px;padding:14px 20px;font-weight:800;box-shadow:0 10px 28px -8px rgba(0,0,0,.5)}
+@media(max-width:960px){.fab{display:inline-flex}}
+
+.wip{min-height:70vh;display:grid;place-items:center;text-align:center;padding:80px 24px}
+.wip .ic{width:72px;height:72px;margin:0 auto 14px;border-radius:16px;background:var(--dark);color:var(--amber);display:grid;place-items:center}
+.wip .ic svg.i{width:38px;height:38px}
+.wip h1{font-size:clamp(40px,5.4vw,64px);font-weight:800;margin:6px 0 14px}
+.wip p{color:var(--muted);max-width:520px;margin:0 auto 28px;font-size:17px}
+.wip .ctas{justify-content:center}
+section[id]{scroll-margin-top:84px}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/><path d="M9 3v2h6V3"/></symbol>
+    <symbol id="i-tire" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v5M12 16v5M3 12h5M16 12h5"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.3 5.3L3 18l3 3 6.4-6.4a4 4 0 0 0 5.3-5.3l-2.5 2.5-2.5-.5-.5-2.5z"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/><circle cx="12" cy="12" r="7"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></symbol>
+    <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2v20M4.9 6l14.2 12M19.1 6 4.9 18"/><path d="m9 4 3 2 3-2M9 20l3-2 3 2"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><path d="M3 16v-3l2-5a2 2 0 0 1 1.9-1.3h10.2A2 2 0 0 1 19 8l2 5v3"/><rect x="2.5" y="13" width="19" height="4" rx="1"/><circle cx="7" cy="18.5" r="1.5"/><circle cx="17" cy="18.5" r="1.5"/></symbol>
+    <symbol id="i-cog" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/><circle cx="18" cy="17" r="2"/></symbol>
+  </defs>
+</svg>
+
+<div class="proposal"><b>Bozza di proposta</b> realizzata da Neoverso per il nuovo sito di Elettrauto Sempione S.r.l. · Non è il sito ufficiale · <a href="https://neoverso.it/?a=elettrauto-sempione">Chi siamo</a></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#"><span class="mk"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><span><b>Elettrauto Sempione</b><small>Meccanica · gomme · centro revisioni auto e moto</small></span></a>
+    <nav class="menu" id="menu">
+      <a href="#servizi">Servizi</a>
+      <a href="#servizi">Centro revisioni</a>
+      <a href="#chi-siamo">Chi siamo</a>
+      <a href="#contatti">Contatti</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:8px">
+      <a class="btn btn-a" href="tel:+390331494056">☎ <span class="t">0331 494056</span></a>
+      <button class="burger" aria-label="Apri il menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="home">
+
+<section class="hero">
+  <div class="wrap">
+    <div class="tag"><i></i> Nerviano (MI) · via Santa Maria 26b</div>
+    <h1>Elettrauto, meccanica e gomme. <span>Affida la tua auto a mani esperte.</span></h1>
+    <p>Impianti elettrici e illuminazione, condizionatori, pneumatici, meccanica, alternatori e motorini d'avviamento. E un centro revisioni per auto e moto.</p>
+    <div class="ctas">
+      <a class="btn btn-a" href="tel:+390331494056">☎ Chiama lo 0331 494056</a>
+      <a class="btn btn-line" href="#servizi">Tutti i servizi</a>
+    </div>
+    <div class="facts">
+      <div><b>Dal 1980</b><span>fondata da Romano Ravizza</span></div>
+      <div><b>Auto e moto</b><span>centro revisioni</span></div>
+      <div><b>Ogni marca</b><span>di pneumatici</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="servizi">
+  <div class="wrap">
+    <div class="kick">Cosa facciamo</div>
+    <h2 class="h2">Un'unica officina per elettrauto, meccanica, gomme e revisioni</h2>
+    <p class="lead">Per informazioni su qualsiasi servizio chiamateci o scriveteci.</p>
+
+    <div class="feat">
+      <div class="fcard"><span class="lab">Auto e moto</span>
+        <div class="ic"><svg class="i"><use href="#i-check"/></svg></div>
+        <h3>Centro revisioni</h3>
+        <p>Revisioni di auto e moto.</p>
+        <a class="btn btn-a" href="tel:+390331494056">☎ Chiedi per la revisione</a>
+      </div>
+      <div class="fcard">
+        <div class="ic"><svg class="i"><use href="#i-tire"/></svg></div>
+        <h3>Gommista</h3>
+        <p>Sostituzione pneumatici, con una vasta gamma di pneumatici di qualunque marca.</p>
+        <a class="btn btn-line" href="tel:+390331494056">☎ Chiedi un preventivo gomme</a>
+      </div>
+    </div>
+
+    <div class="svc">
+      <div class="card"><span class="ic"><svg class="i"><use href="#i-bolt"/></svg></span><div><h3>Meccanica, motoristica e impianti elettrici</h3><p>Chiamateci per informazioni su questo servizio.</p><a href="tel:+390331494056">Chiama</a></div></div>
+      <div class="card"><span class="ic"><svg class="i"><use href="#i-gear"/></svg></span><div><h3>Revisione alternatori e motorini d'avviamento</h3><p>Chiamateci per informazioni su questo servizio.</p><a href="tel:+390331494056">Chiama</a></div></div>
+      <div class="card"><span class="ic"><svg class="i"><use href="#i-bulb"/></svg></span><div><h3>Illuminazione</h3><p>Chiamateci per informazioni su questo servizio.</p><a href="tel:+390331494056">Chiama</a></div></div>
+      <div class="card"><span class="ic"><svg class="i"><use href="#i-snow"/></svg></span><div><h3>Carica e riparazione condizionatori</h3><p>Chiamateci per informazioni su questo servizio.</p><a href="tel:+390331494056">Chiama</a></div></div>
+      <div class="card"><span class="ic"><svg class="i"><use href="#i-wrench"/></svg></span><div><h3>Manutenzione generale</h3><p>Chiamateci per informazioni su questo servizio.</p><a href="tel:+390331494056">Chiama</a></div></div>
+      <div class="card"><span class="ic"><svg class="i"><use href="#i-car"/></svg></span><div><h3>Auto d'epoca</h3><p>Chiamateci per informazioni su questo servizio.</p><a href="tel:+390331494056">Chiama</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="chi-siamo">
+  <div class="wrap about-grid">
+    <div class="ph">
+      <div class="fb"><span>1980</span>Elettrauto Sempione</div>
+      <img src="https://b4ef2af9d9.cbaul-cdnwnd.com/bdfd64aa1e84dcd8d23423aca2dfe260/200000000-dee93dfe6b/Immagine%20346.JPG?ph=b4ef2af9d9" alt="Elettrauto Sempione" loading="lazy" onerror="this.remove()">
+    </div>
+    <div>
+      <div class="kick">Chi siamo</div>
+      <h2 class="h2">Mani esperte dal 1980</h2>
+      <p class="lead">Elettrauto Sempione nasce nel 1980 dall'esperienza del suo fondatore, Romano Ravizza.</p>
+      <div class="points">
+        <div class="pt"><span class="n">01</span><div><b>Esperienza dal 1980</b><span>Un'attività nata dall'esperienza del fondatore Romano Ravizza.</span></div></div>
+        <div class="pt"><span class="n">02</span><div><b>Tutto in un posto</b><span>Elettrauto, meccanica, gomme e revisioni: un solo riferimento per la tua auto.</span></div></div>
+        <div class="pt"><span class="n">03</span><div><b>Auto e moto</b><span>Il centro revisioni segue sia le auto sia le moto.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="cta">
+    <div><h2>Revisione in scadenza o un guasto elettrico?</h2><p>Chiamaci o scrivici: ti diamo tutte le informazioni per la revisione di auto e moto e per ogni intervento in officina.</p></div>
+    <div class="ctas"><a class="btn btn-d" href="tel:+390331494056">☎ 0331 494056</a><a class="btn btn-o" href="mailto:elettrauto_sempione@libero.it?subject=Richiesta%20informazioni">✉ Scrivici</a></div>
+  </div>
+</div>
+
+<section id="contatti">
+  <div class="wrap contact">
+    <div>
+      <div class="kick">Contatti</div>
+      <h2 class="h2" style="margin-bottom:22px">Dove siamo</h2>
+      <div class="row"><span>Indirizzo</span><div>Via Santa Maria 26b<br>20014 Nerviano (MI)</div></div>
+      <div class="row"><span>Telefono</span><div><a href="tel:+390331494056"><b>0331 494056</b></a></div></div>
+      <div class="row"><span>Email</span><div><a href="mailto:elettrauto_sempione@libero.it">elettrauto_sempione@libero.it</a></div></div>
+      <div class="ctas" style="margin-top:26px"><a class="btn btn-a" href="tel:+390331494056">☎ Chiama</a><a class="btn btn-w" style="border:1px solid var(--line)" href="https://www.google.com/maps/dir/?api=1&amp;destination=Via+Santa+Maria+26b,+20014+Nerviano+MI">Indicazioni stradali</a></div>
+    </div>
+    <div class="map"><iframe title="Mappa: Via Santa Maria 26b, Nerviano" loading="lazy" src="https://www.google.com/maps?q=Via+Santa+Maria+26b,+20014+Nerviano+MI&amp;output=embed"></iframe></div>
+  </div>
+</section>
+
+</main>
+
+<main id="wip" class="wip" hidden>
+  <div>
+    <div class="ic"><svg class="i"><use href="#i-wrench"/></svg></div>
+    <div class="kick" id="wip-k">Elettrauto Sempione</div>
+    <h1>Pagina in costruzione</h1>
+    <p>Questa sezione sarà disponibile nel nuovo sito completo. Nel frattempo chiamaci o scrivici per qualsiasi informazione.</p>
+    <div class="ctas"><a class="btn btn-a" href="#">← Torna alla home</a><a class="btn btn-w" style="border:1px solid var(--line)" href="tel:+390331494056">☎ 0331 494056</a></div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>Elettrauto Sempione S.r.l. · Via Santa Maria 26b, 20014 Nerviano (MI)<br><a href="tel:+390331494056">0331 494056</a> · <a href="mailto:elettrauto_sempione@libero.it">elettrauto_sempione@libero.it</a></div>
+    <div>Bozza di proposta grafica · non è il sito ufficiale</div>
+  </div>
+</footer>
+
+<a class="fab" href="tel:+390331494056">☎ Chiama</a>
+
+<script>
+(function(){
+  var titles={"p-servizi":"Servizi","p-revisioni":"Centro revisioni","p-chi-siamo":"Chi siamo","p-contatti":"Contatti"};
+  var home=document.getElementById('home'),wip=document.getElementById('wip'),menu=document.getElementById('menu');
+  function route(){var h=location.hash.slice(1);menu.classList.remove('open');
+    if(titles[h]){home.hidden=true;wip.hidden=false;document.getElementById('wip-k').textContent=titles[h];window.scrollTo(0,0);}
+    else{home.hidden=false;wip.hidden=true;var t=h&&document.getElementById(h);if(t&&t!==home)setTimeout(function(){t.scrollIntoView();},0);}}
+  window.addEventListener('hashchange',route);route();
+})();
+</script>
+</body>
+</html>
